@@ -1,0 +1,62 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                       comparison k prop  nma direct indir.  RoR     z p-value
+               Booster training : Feedback device 0    0 1.98      .   1.98    .     .       .
+       Booster training : Instructor-led teaching 1 0.71 1.39   1.68   0.88 1.91  0.74  0.4576
+        Booster training : Other training formats 0    0 4.85      .   4.85    .     .       .
+                 Booster training : Self-learning 1 0.72 0.95   0.87   1.17 0.74 -0.35  0.7229
+               Booster training : Spaced learning 0    0 1.42      .   1.42    .     .       .
+          Booster training : Traditional training 1 0.52 3.69   3.19   4.31 0.74 -0.28  0.7829
+        Feedback device : Instructor-led teaching 0    0 0.70      .   0.70    .     .       .
+         Feedback device : Other training formats 0    0 2.45      .   2.45    .     .       .
+                  Feedback device : Self-learning 0    0 0.48      .   0.48    .     .       .
+                Feedback device : Spaced learning 0    0 0.72      .   0.72    .     .       .
+           Feedback device : Traditional training 2 1.00 1.87   1.87      .    .     .       .
+ Instructor-led teaching : Other training formats 0    0 3.49      .   3.49    .     .       .
+          Instructor-led teaching : Self-learning 3 0.99 0.68   0.69   0.21 3.34  0.50  0.6147
+        Instructor-led teaching : Spaced learning 0    0 1.02      .   1.02    .     .       .
+   Instructor-led teaching : Traditional training 0    0 2.65      .   2.65    .     .       .
+           Other training formats : Self-learning 0    0 0.20      .   0.20    .     .       .
+         Other training formats : Spaced learning 0    0 0.29      .   0.29    .     .       .
+    Other training formats : Traditional training 1 1.00 0.76   0.76      .    .     .       .
+                  Self-learning : Spaced learning 0    0 1.50      .   1.50    .     .       .
+             Self-learning : Traditional training 1 0.63 3.90   4.37   3.23 1.35  0.28  0.7829
+           Spaced learning : Traditional training 4 1.00 2.60   2.60      .    .     .       .
+
+Random effects model: 
+
+                                       comparison k prop  nma direct indir.  RoR     z p-value
+               Booster training : Feedback device 0    0 1.79      .   1.79    .     .       .
+       Booster training : Instructor-led teaching 1 0.70 1.39   1.68   0.89 1.88  0.46  0.6438
+        Booster training : Other training formats 0    0 4.76      .   4.76    .     .       .
+                 Booster training : Self-learning 1 0.66 0.93   0.87   1.05 0.83 -0.15  0.8806
+               Booster training : Spaced learning 0    0 2.10      .   2.10    .     .       .
+          Booster training : Traditional training 1 0.57 3.62   3.19   4.31 0.74 -0.21  0.8372
+        Feedback device : Instructor-led teaching 0    0 0.78      .   0.78    .     .       .
+         Feedback device : Other training formats 0    0 2.66      .   2.66    .     .       .
+                  Feedback device : Self-learning 0    0 0.52      .   0.52    .     .       .
+                Feedback device : Spaced learning 0    0 1.17      .   1.17    .     .       .
+           Feedback device : Traditional training 2 1.00 2.03   2.03      .    .     .       .
+ Instructor-led teaching : Other training formats 0    0 3.42      .   3.42    .     .       .
+          Instructor-led teaching : Self-learning 3 0.98 0.67   0.68   0.26 2.62  0.32  0.7506
+        Instructor-led teaching : Spaced learning 0    0 1.51      .   1.51    .     .       .
+   Instructor-led teaching : Traditional training 0    0 2.60      .   2.60    .     .       .
+           Other training formats : Self-learning 0    0 0.19      .   0.19    .     .       .
+         Other training formats : Spaced learning 0    0 0.44      .   0.44    .     .       .
+    Other training formats : Traditional training 1 1.00 0.76   0.76      .    .     .       .
+                  Self-learning : Spaced learning 0    0 2.27      .   2.27    .     .       .
+             Self-learning : Traditional training 1 0.64 3.91   4.37   3.23 1.35  0.21  0.8372
+           Spaced learning : Traditional training 4 1.00 1.73   1.73      .    .     .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (OR) in network meta-analysis
+ direct     - Estimated treatment effect (OR) derived from direct evidence
+ indir.     - Estimated treatment effect (OR) derived from indirect evidence
+ RoR        - Ratio of Ratios (direct versus indirect)
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

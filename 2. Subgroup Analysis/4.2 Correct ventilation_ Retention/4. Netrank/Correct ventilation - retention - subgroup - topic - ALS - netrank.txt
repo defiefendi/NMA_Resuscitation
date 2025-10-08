@@ -1,0 +1,12 @@
+                          P-score (common)
+Simulation-based training           0.9495
+High-fidelity manikins              0.7489
+Spaced learning                     0.4235
+Traditional training                0.2060
+Interactive learning                0.1721
+                          P-score (random)
+Simulation-based training           0.9495
+High-fidelity manikins              0.7489
+Spaced learning                     0.4235
+Traditional training                0.2060
+Interactive learning                0.1721

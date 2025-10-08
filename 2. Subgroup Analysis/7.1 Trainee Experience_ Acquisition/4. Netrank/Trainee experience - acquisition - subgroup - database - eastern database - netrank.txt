@@ -1,0 +1,16 @@
+                          P-score (common) P-score (random)
+Precourse preparation               1.0000           0.9930
+High-fidelity manikins              0.5963           0.7900
+Feedback device                     0.8487           0.7194
+Teamwork training                   0.7682           0.6532
+Interactive learning                0.9036           0.6335
+Simulation-based training           0.4423           0.6219
+Debriefing                          0.6271           0.5634
+Flipped classroom                   0.5354           0.5184
+Computer-based simulation           0.3651           0.4616
+Online learning                     0.6891           0.4391
+Other training formats              0.2108           0.2863
+Virtual reality                     0.2379           0.2726
+Peer-assisted learning              0.1502           0.2439
+Traditional training                0.1074           0.1574
+Video                               0.0180           0.1465

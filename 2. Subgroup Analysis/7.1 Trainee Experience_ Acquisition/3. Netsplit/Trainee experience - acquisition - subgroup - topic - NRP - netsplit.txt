@@ -1,0 +1,76 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                         comparison k prop   nma direct indir. Diff z p-value
+     High-fidelity manikins : Low-fidelity manikins 1 1.00  1.18   1.18      .    . .       .
+           High-fidelity manikins : Online learning 0    0  0.19      .   0.19    . .       .
+             High-fidelity manikins : Self-learning 0    0  0.32      .   0.32    . .       .
+ High-fidelity manikins : Simulation-based training 0    0 -1.90      .  -1.90    . .       .
+      High-fidelity manikins : Traditional training 1 1.00  0.28   0.28      .    . .       .
+                     High-fidelity manikins : Video 0    0  0.72      .   0.72    . .       .
+           High-fidelity manikins : Virtual reality 0    0  0.21      .   0.21    . .       .
+            Low-fidelity manikins : Online learning 0    0 -0.99      .  -0.99    . .       .
+              Low-fidelity manikins : Self-learning 0    0 -0.86      .  -0.86    . .       .
+  Low-fidelity manikins : Simulation-based training 0    0 -3.08      .  -3.08    . .       .
+       Low-fidelity manikins : Traditional training 0    0 -0.90      .  -0.90    . .       .
+                      Low-fidelity manikins : Video 0    0 -0.45      .  -0.45    . .       .
+            Low-fidelity manikins : Virtual reality 0    0 -0.97      .  -0.97    . .       .
+                    Online learning : Self-learning 0    0  0.13      .   0.13    . .       .
+        Online learning : Simulation-based training 0    0 -2.10      .  -2.10    . .       .
+             Online learning : Traditional training 2 1.00  0.08   0.08      .    . .       .
+                            Online learning : Video 0    0  0.53      .   0.53    . .       .
+                  Online learning : Virtual reality 0    0  0.01      .   0.01    . .       .
+          Self-learning : Simulation-based training 0    0 -2.22      .  -2.22    . .       .
+               Self-learning : Traditional training 1 1.00 -0.04  -0.04      .    . .       .
+                              Self-learning : Video 0    0  0.40      .   0.40    . .       .
+                    Self-learning : Virtual reality 0    0 -0.11      .  -0.11    . .       .
+   Simulation-based training : Traditional training 3 1.00  2.18   2.18      .    . .       .
+                  Simulation-based training : Video 0    0  2.63      .   2.63    . .       .
+        Simulation-based training : Virtual reality 0    0  2.11      .   2.11    . .       .
+                       Video : Traditional training 0    0 -0.45      .  -0.45    . .       .
+             Virtual reality : Traditional training 1 1.00  0.07   0.07      .    . .       .
+                            Video : Virtual reality 2 1.00 -0.52  -0.52      .    . .       .
+
+Random effects model: 
+
+                                         comparison k prop   nma direct indir. Diff z p-value
+     High-fidelity manikins : Low-fidelity manikins 1 1.00  1.18   1.18      .    . .       .
+           High-fidelity manikins : Online learning 0    0  0.32      .   0.32    . .       .
+             High-fidelity manikins : Self-learning 0    0  0.32      .   0.32    . .       .
+ High-fidelity manikins : Simulation-based training 0    0 -1.93      .  -1.93    . .       .
+      High-fidelity manikins : Traditional training 1 1.00  0.28   0.28      .    . .       .
+                     High-fidelity manikins : Video 0    0  0.73      .   0.73    . .       .
+           High-fidelity manikins : Virtual reality 0    0  0.21      .   0.21    . .       .
+            Low-fidelity manikins : Online learning 0    0 -0.86      .  -0.86    . .       .
+              Low-fidelity manikins : Self-learning 0    0 -0.86      .  -0.86    . .       .
+  Low-fidelity manikins : Simulation-based training 0    0 -3.10      .  -3.10    . .       .
+       Low-fidelity manikins : Traditional training 0    0 -0.90      .  -0.90    . .       .
+                      Low-fidelity manikins : Video 0    0 -0.44      .  -0.44    . .       .
+            Low-fidelity manikins : Virtual reality 0    0 -0.97      .  -0.97    . .       .
+                    Online learning : Self-learning 0    0 -0.00      .  -0.00    . .       .
+        Online learning : Simulation-based training 0    0 -2.25      .  -2.25    . .       .
+             Online learning : Traditional training 2 1.00 -0.04  -0.04      .    . .       .
+                            Online learning : Video 0    0  0.41      .   0.41    . .       .
+                  Online learning : Virtual reality 0    0 -0.11      .  -0.11    . .       .
+          Self-learning : Simulation-based training 0    0 -2.25      .  -2.25    . .       .
+               Self-learning : Traditional training 1 1.00 -0.04  -0.04      .    . .       .
+                              Self-learning : Video 0    0  0.42      .   0.42    . .       .
+                    Self-learning : Virtual reality 0    0 -0.11      .  -0.11    . .       .
+   Simulation-based training : Traditional training 3 1.00  2.20   2.20      .    . .       .
+                  Simulation-based training : Video 0    0  2.66      .   2.66    . .       .
+        Simulation-based training : Virtual reality 0    0  2.13      .   2.13    . .       .
+                       Video : Traditional training 0    0 -0.46      .  -0.46    . .       .
+             Virtual reality : Traditional training 1 1.00  0.07   0.07      .    . .       .
+                            Video : Virtual reality 2 1.00 -0.53  -0.53      .    . .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

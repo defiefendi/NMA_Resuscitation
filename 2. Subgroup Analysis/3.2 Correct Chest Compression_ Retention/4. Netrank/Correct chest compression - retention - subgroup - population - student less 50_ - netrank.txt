@@ -1,0 +1,8 @@
+                        P-score (common) P-score (random)
+Self-learning                     0.8621           0.8258
+Booster training                  0.8052           0.7712
+Instructor-led teaching           0.5690           0.5874
+Feedback device                   0.4299           0.5468
+Spaced learning                   0.6479           0.4722
+Traditional training              0.1386           0.1589
+Other training formats            0.0474           0.1378

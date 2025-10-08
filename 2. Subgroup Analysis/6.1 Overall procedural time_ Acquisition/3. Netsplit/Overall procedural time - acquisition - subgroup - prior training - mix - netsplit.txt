@@ -1,0 +1,92 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                    comparison k prop     nma  direct  indir.    Diff     z p-value
+                  Debriefing : Feedback device 1 1.00 -2.0384 -2.0384       .       .     .       .
+                  Debriefing : Hybrid learning 0    0 -1.7390       . -1.7390       .     .       .
+                 Debriefing : In situ training 0    0 -1.2454       . -1.2454       .     .       .
+           Debriefing : Peer-assisted learning 0    0 -2.2776       . -2.2776       .     .       .
+                    Debriefing : Self-learning 0    0 -1.3674       . -1.3674       .     .       .
+                  Debriefing : Spaced learning 0    0 -2.0480       . -2.0480       .     .       .
+             Debriefing : Traditional training 0    0 -2.0111       . -2.0111       .     .       .
+                  Debriefing : Virtual reality 0    0 -2.5516       . -2.5516       .     .       .
+             Feedback device : Hybrid learning 0    0  0.2994       .  0.2994       .     .       .
+            Feedback device : In situ training 0    0  0.7930       .  0.7930       .     .       .
+      Feedback device : Peer-assisted learning 0    0 -0.2392       . -0.2392       .     .       .
+               Feedback device : Self-learning 0    0  0.6710       .  0.6710       .     .       .
+             Feedback device : Spaced learning 0    0 -0.0096       . -0.0096       .     .       .
+        Feedback device : Traditional training 2 1.00  0.0273  0.0273       .       .     .       .
+             Feedback device : Virtual reality 0    0 -0.5132       . -0.5132       .     .       .
+            Hybrid learning : In situ training 0    0  0.4936       .  0.4936       .     .       .
+      Hybrid learning : Peer-assisted learning 0    0 -0.5386       . -0.5386       .     .       .
+               Hybrid learning : Self-learning 1 0.71  0.3716  0.0216  1.2418 -1.2202 -3.41  0.0006
+             Hybrid learning : Spaced learning 0    0 -0.3090       . -0.3090       .     .       .
+        Hybrid learning : Traditional training 1 0.78 -0.2721  0.0216 -1.2967  1.3183  3.41  0.0006
+             Hybrid learning : Virtual reality 0    0 -0.8126       . -0.8126       .     .       .
+     In situ training : Peer-assisted learning 0    0 -1.0321       . -1.0321       .     .       .
+              In situ training : Self-learning 0    0 -0.1220       . -0.1220       .     .       .
+            In situ training : Spaced learning 0    0 -0.8026       . -0.8026       .     .       .
+       In situ training : Traditional training 2 1.00 -0.7657 -0.7657       .       .     .       .
+            In situ training : Virtual reality 0    0 -1.3062       . -1.3062       .     .       .
+        Peer-assisted learning : Self-learning 0    0  0.9102       .  0.9102       .     .       .
+      Peer-assisted learning : Spaced learning 0    0  0.2296       .  0.2296       .     .       .
+ Peer-assisted learning : Traditional training 1 1.00  0.2665  0.2665       .       .     .       .
+      Peer-assisted learning : Virtual reality 0    0 -0.2740       . -0.2740       .     .       .
+               Self-learning : Spaced learning 0    0 -0.6806       . -0.6806       .     .       .
+          Self-learning : Traditional training 2 1.00 -0.6437 -0.6437       .       .     .       .
+               Self-learning : Virtual reality 0    0 -1.1842       . -1.1842       .     .       .
+        Spaced learning : Traditional training 1 1.00  0.0369  0.0369       .       .     .       .
+             Spaced learning : Virtual reality 0    0 -0.5036       . -0.5036       .     .       .
+        Virtual reality : Traditional training 1 1.00  0.5405  0.5405       .       .     .       .
+
+Random effects model: 
+
+                                    comparison k prop     nma  direct  indir.    Diff     z p-value
+                  Debriefing : Feedback device 1 1.00 -2.0384 -2.0384       .       .     .       .
+                  Debriefing : Hybrid learning 0    0 -1.8277       . -1.8277       .     .       .
+                 Debriefing : In situ training 0    0 -1.2135       . -1.2135       .     .       .
+           Debriefing : Peer-assisted learning 0    0 -2.2665       . -2.2665       .     .       .
+                    Debriefing : Self-learning 0    0 -1.6039       . -1.6039       .     .       .
+                  Debriefing : Spaced learning 0    0 -2.0370       . -2.0370       .     .       .
+             Debriefing : Traditional training 0    0 -2.0001       . -2.0001       .     .       .
+                  Debriefing : Virtual reality 0    0 -2.5406       . -2.5406       .     .       .
+             Feedback device : Hybrid learning 0    0  0.2107       .  0.2107       .     .       .
+            Feedback device : In situ training 0    0  0.8249       .  0.8249       .     .       .
+      Feedback device : Peer-assisted learning 0    0 -0.2281       . -0.2281       .     .       .
+               Feedback device : Self-learning 0    0  0.4345       .  0.4345       .     .       .
+             Feedback device : Spaced learning 0    0  0.0014       .  0.0014       .     .       .
+        Feedback device : Traditional training 2 1.00  0.0383  0.0383       .       .     .       .
+             Feedback device : Virtual reality 0    0 -0.5022       . -0.5022       .     .       .
+            Hybrid learning : In situ training 0    0  0.6143       .  0.6143       .     .       .
+      Hybrid learning : Peer-assisted learning 0    0 -0.4388       . -0.4388       .     .       .
+               Hybrid learning : Self-learning 1 0.85  0.2238  0.0216  1.3886 -1.3670 -1.30  0.1933
+             Hybrid learning : Spaced learning 0    0 -0.2093       . -0.2093       .     .       .
+        Hybrid learning : Traditional training 1 0.86 -0.1724  0.0216 -1.3731  1.3947  1.30  0.1933
+             Hybrid learning : Virtual reality 0    0 -0.7129       . -0.7129       .     .       .
+     In situ training : Peer-assisted learning 0    0 -1.0531       . -1.0531       .     .       .
+              In situ training : Self-learning 0    0 -0.3905       . -0.3905       .     .       .
+            In situ training : Spaced learning 0    0 -0.8235       . -0.8235       .     .       .
+       In situ training : Traditional training 2 1.00 -0.7866 -0.7866       .       .     .       .
+            In situ training : Virtual reality 0    0 -1.3271       . -1.3271       .     .       .
+        Peer-assisted learning : Self-learning 0    0  0.6626       .  0.6626       .     .       .
+      Peer-assisted learning : Spaced learning 0    0  0.2296       .  0.2296       .     .       .
+ Peer-assisted learning : Traditional training 1 1.00  0.2665  0.2665       .       .     .       .
+      Peer-assisted learning : Virtual reality 0    0 -0.2740       . -0.2740       .     .       .
+               Self-learning : Spaced learning 0    0 -0.4330       . -0.4330       .     .       .
+          Self-learning : Traditional training 2 1.00 -0.3961 -0.3961       .       .     .       .
+               Self-learning : Virtual reality 0    0 -0.9366       . -0.9366       .     .       .
+        Spaced learning : Traditional training 1 1.00  0.0369  0.0369       .       .     .       .
+             Spaced learning : Virtual reality 0    0 -0.5036       . -0.5036       .     .       .
+        Virtual reality : Traditional training 1 1.00  0.5405  0.5405       .       .     .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

@@ -1,0 +1,20 @@
+                          P-score (common) P-score (random)
+Simulation-based training           0.9395           0.9153
+Computer-based simulation           0.9671           0.9073
+Precourse preparation               0.5654           0.8447
+Feedback device                     0.9250           0.8299
+Flipped classroom                   0.7995           0.6588
+Online learning                     0.7201           0.6178
+Interactive learning                0.7677           0.6008
+Other training formats              0.6858           0.5590
+Peer-assisted learning              0.4357           0.5044
+High-fidelity manikins              0.5298           0.4509
+Self-learning                       0.3971           0.3809
+Virtual reality                     0.3910           0.3641
+Instructor-led teaching             0.2841           0.3296
+No intervention                     0.2287           0.3155
+Traditional training                0.2969           0.3013
+Hybrid learning                     0.1858           0.2834
+Cognitive aid                       0.1630           0.2524
+Low-fidelity manikins               0.1533           0.1979
+Video                               0.0648           0.1861

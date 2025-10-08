@@ -1,0 +1,10 @@
+                       P-score (common) P-score (random)
+Debriefing                       1.0000           0.9960
+In situ training                 0.8479           0.8346
+Self-learning                    0.7741           0.6742
+Hybrid learning                  0.5982           0.5088
+Traditional training             0.4025           0.3940
+Spaced learning                  0.3525           0.3787
+Feedback device                  0.3607           0.3679
+Peer-assisted learning           0.1372           0.2329
+Virtual reality                  0.0268           0.1129

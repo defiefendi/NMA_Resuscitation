@@ -1,0 +1,32 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                             comparison k prop  nma direct indir. RoR z p-value
+      Feedback device : Spaced learning 0    0 0.73      .   0.73   . .       .
+ Feedback device : Traditional training 2 1.00 1.07   1.07      .   . .       .
+                Feedback device : Video 0    0 0.63      .   0.63   . .       .
+ Spaced learning : Traditional training 1 1.00 1.47   1.47      .   . .       .
+                Spaced learning : Video 0    0 0.87      .   0.87   . .       .
+           Video : Traditional training 3 1.00 1.68   1.68      .   . .       .
+
+Random effects model: 
+
+                             comparison k prop  nma direct indir. RoR z p-value
+      Feedback device : Spaced learning 0    0 0.73      .   0.73   . .       .
+ Feedback device : Traditional training 2 1.00 1.07   1.07      .   . .       .
+                Feedback device : Video 0    0 0.63      .   0.63   . .       .
+ Spaced learning : Traditional training 1 1.00 1.47   1.47      .   . .       .
+                Spaced learning : Video 0    0 0.87      .   0.87   . .       .
+           Video : Traditional training 3 1.00 1.68   1.68      .   . .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (OR) in network meta-analysis
+ direct     - Estimated treatment effect (OR) derived from direct evidence
+ indir.     - Estimated treatment effect (OR) derived from indirect evidence
+ RoR        - Ratio of Ratios (direct versus indirect)
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

@@ -1,0 +1,10 @@
+                          P-score (common) P-score (random)
+Precourse preparation               0.9965           0.8460
+Interactive learning                0.4217           0.6715
+Online learning                     0.8228           0.6559
+High-fidelity manikins              0.7243           0.6186
+Debriefing                          0.5241           0.4837
+Simulation-based training           0.4758           0.4492
+Flipped classroom                   0.3386           0.3785
+Virtual reality                     0.1922           0.3144
+Traditional training                0.0039           0.0822

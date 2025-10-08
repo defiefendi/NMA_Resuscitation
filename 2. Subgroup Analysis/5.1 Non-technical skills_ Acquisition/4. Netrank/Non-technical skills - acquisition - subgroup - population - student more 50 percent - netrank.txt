@@ -1,0 +1,12 @@
+                       P-score (common) P-score (random)
+Low-fidelity manikins            0.9199           0.8220
+Interactive learning             0.6200           0.7926
+Online learning                  0.9346           0.7864
+High-fidelity manikins           0.6326           0.6376
+Debriefing                       0.6967           0.6127
+Flipped classroom                0.5508           0.5072
+Virtual reality                  0.5148           0.4815
+Other training formats           0.2607           0.2648
+Self-learning                    0.1905           0.2469
+Traditional training             0.1593           0.2041
+No intervention                  0.0201           0.1443

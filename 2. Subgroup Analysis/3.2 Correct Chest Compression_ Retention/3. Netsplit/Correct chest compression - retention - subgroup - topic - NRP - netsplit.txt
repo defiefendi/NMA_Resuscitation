@@ -1,0 +1,22 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                           comparison k prop  nma direct indir. RoR z p-value
+ Self-learning : Traditional training 1 1.00 4.37   4.37      .   . .       .
+
+Random effects model: 
+
+                           comparison k prop  nma direct indir. RoR z p-value
+ Self-learning : Traditional training 1 1.00 4.37   4.37      .   . .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (OR) in network meta-analysis
+ direct     - Estimated treatment effect (OR) derived from direct evidence
+ indir.     - Estimated treatment effect (OR) derived from indirect evidence
+ RoR        - Ratio of Ratios (direct versus indirect)
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

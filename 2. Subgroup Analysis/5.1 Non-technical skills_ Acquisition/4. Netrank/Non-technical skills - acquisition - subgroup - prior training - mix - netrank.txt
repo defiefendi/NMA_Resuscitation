@@ -1,0 +1,4 @@
+                       P-score (common) P-score (random)
+Online learning                  0.8412           0.7150
+Other training formats           0.6439           0.5763
+Traditional training             0.0149           0.2087

@@ -1,0 +1,5 @@
+                          P-score (common) P-score (random)
+Simulation-based training           0.9708           0.9708
+Traditional training                0.3782           0.3782
+Computer-based simulation           0.3681           0.3681
+Video                               0.2829           0.2829

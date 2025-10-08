@@ -1,0 +1,230 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                            comparison k prop   nma direct indir.  Diff     z  p-value
+                Computer-based simulation : Debriefing 0    0 -0.52      .  -0.52     .     .        .
+           Computer-based simulation : Feedback device 0    0 -1.00      .  -1.00     .     .        .
+         Computer-based simulation : Flipped classroom 0    0 -0.33      .  -0.33     .     .        .
+    Computer-based simulation : High-fidelity manikins 0    0 -0.44      .  -0.44     .     .        .
+      Computer-based simulation : Interactive learning 0    0 -1.14      .  -1.14     .     .        .
+           Computer-based simulation : Online learning 0    0 -0.62      .  -0.62     .     .        .
+    Computer-based simulation : Other training formats 0    0 -0.16      .  -0.16     .     .        .
+    Computer-based simulation : Peer-assisted learning 0    0  0.43      .   0.43     .     .        .
+     Computer-based simulation : Precourse preparation 0    0 -3.30      .  -3.30     .     .        .
+ Computer-based simulation : Simulation-based training 1 0.82 -0.17   0.05  -1.22  1.27  5.90 < 0.0001
+         Computer-based simulation : Teamwork training 0    0 -0.77      .  -0.77     .     .        .
+      Computer-based simulation : Traditional training 1 0.87  0.47   0.28   1.68 -1.40 -5.90 < 0.0001
+                     Computer-based simulation : Video 0    0  0.64      .   0.64     .     .        .
+           Computer-based simulation : Virtual reality 0    0  0.40      .   0.40     .     .        .
+                          Debriefing : Feedback device 0    0 -0.48      .  -0.48     .     .        .
+                        Debriefing : Flipped classroom 0    0  0.19      .   0.19     .     .        .
+                   Debriefing : High-fidelity manikins 0    0  0.08      .   0.08     .     .        .
+                     Debriefing : Interactive learning 0    0 -0.62      .  -0.62     .     .        .
+                          Debriefing : Online learning 0    0 -0.10      .  -0.10     .     .        .
+                   Debriefing : Other training formats 0    0  0.36      .   0.36     .     .        .
+                   Debriefing : Peer-assisted learning 0    0  0.95      .   0.95     .     .        .
+                    Debriefing : Precourse preparation 0    0 -2.78      .  -2.78     .     .        .
+                Debriefing : Simulation-based training 0    0  0.35      .   0.35     .     .        .
+                        Debriefing : Teamwork training 0    0 -0.25      .  -0.25     .     .        .
+                     Debriefing : Traditional training 1 1.00  0.99   0.99      .     .     .        .
+                                    Debriefing : Video 0    0  1.16      .   1.16     .     .        .
+                          Debriefing : Virtual reality 0    0  0.92      .   0.92     .     .        .
+                   Feedback device : Flipped classroom 0    0  0.67      .   0.67     .     .        .
+              Feedback device : High-fidelity manikins 0    0  0.56      .   0.56     .     .        .
+                Feedback device : Interactive learning 0    0 -0.14      .  -0.14     .     .        .
+                     Feedback device : Online learning 0    0  0.38      .   0.38     .     .        .
+              Feedback device : Other training formats 0    0  0.84      .   0.84     .     .        .
+              Feedback device : Peer-assisted learning 0    0  1.43      .   1.43     .     .        .
+               Feedback device : Precourse preparation 0    0 -2.30      .  -2.30     .     .        .
+           Feedback device : Simulation-based training 0    0  0.83      .   0.83     .     .        .
+                   Feedback device : Teamwork training 0    0  0.23      .   0.23     .     .        .
+                Feedback device : Traditional training 1 1.00  1.47   1.47      .     .     .        .
+                               Feedback device : Video 0    0  1.64      .   1.64     .     .        .
+                     Feedback device : Virtual reality 0    0  1.40      .   1.40     .     .        .
+            Flipped classroom : High-fidelity manikins 0    0 -0.11      .  -0.11     .     .        .
+              Flipped classroom : Interactive learning 0    0 -0.81      .  -0.81     .     .        .
+                   Flipped classroom : Online learning 0    0 -0.29      .  -0.29     .     .        .
+            Flipped classroom : Other training formats 0    0  0.17      .   0.17     .     .        .
+            Flipped classroom : Peer-assisted learning 0    0  0.76      .   0.76     .     .        .
+             Flipped classroom : Precourse preparation 0    0 -2.97      .  -2.97     .     .        .
+         Flipped classroom : Simulation-based training 0    0  0.16      .   0.16     .     .        .
+                 Flipped classroom : Teamwork training 0    0 -0.44      .  -0.44     .     .        .
+              Flipped classroom : Traditional training 3 1.00  0.80   0.80      .     .     .        .
+                             Flipped classroom : Video 0    0  0.97      .   0.97     .     .        .
+                   Flipped classroom : Virtual reality 0    0  0.73      .   0.73     .     .        .
+         High-fidelity manikins : Interactive learning 0    0 -0.70      .  -0.70     .     .        .
+              High-fidelity manikins : Online learning 0    0 -0.18      .  -0.18     .     .        .
+       High-fidelity manikins : Other training formats 0    0  0.28      .   0.28     .     .        .
+       High-fidelity manikins : Peer-assisted learning 0    0  0.87      .   0.87     .     .        .
+        High-fidelity manikins : Precourse preparation 0    0 -2.86      .  -2.86     .     .        .
+    High-fidelity manikins : Simulation-based training 0    0  0.27      .   0.27     .     .        .
+            High-fidelity manikins : Teamwork training 0    0 -0.33      .  -0.33     .     .        .
+         High-fidelity manikins : Traditional training 5 1.00  0.91   0.91      .     .     .        .
+                        High-fidelity manikins : Video 0    0  1.08      .   1.08     .     .        .
+              High-fidelity manikins : Virtual reality 0    0  0.84      .   0.84     .     .        .
+                Interactive learning : Online learning 0    0  0.52      .   0.52     .     .        .
+         Interactive learning : Other training formats 0    0  0.98      .   0.98     .     .        .
+         Interactive learning : Peer-assisted learning 0    0  1.57      .   1.57     .     .        .
+          Interactive learning : Precourse preparation 0    0 -2.16      .  -2.16     .     .        .
+      Interactive learning : Simulation-based training 0    0  0.97      .   0.97     .     .        .
+              Interactive learning : Teamwork training 0    0  0.37      .   0.37     .     .        .
+           Interactive learning : Traditional training 7 1.00  1.61   1.61      .     .     .        .
+                          Interactive learning : Video 0    0  1.78      .   1.78     .     .        .
+                Interactive learning : Virtual reality 0    0  1.54      .   1.54     .     .        .
+              Online learning : Other training formats 0    0  0.46      .   0.46     .     .        .
+              Online learning : Peer-assisted learning 0    0  1.05      .   1.05     .     .        .
+               Online learning : Precourse preparation 0    0 -2.68      .  -2.68     .     .        .
+           Online learning : Simulation-based training 0    0  0.45      .   0.45     .     .        .
+                   Online learning : Teamwork training 0    0 -0.15      .  -0.15     .     .        .
+                Online learning : Traditional training 4 1.00  1.09   1.09      .     .     .        .
+                               Online learning : Video 0    0  1.26      .   1.26     .     .        .
+                     Online learning : Virtual reality 0    0  1.02      .   1.02     .     .        .
+       Other training formats : Peer-assisted learning 0    0  0.59      .   0.59     .     .        .
+        Other training formats : Precourse preparation 0    0 -3.14      .  -3.14     .     .        .
+    Other training formats : Simulation-based training 0    0 -0.01      .  -0.01     .     .        .
+            Other training formats : Teamwork training 0    0 -0.61      .  -0.61     .     .        .
+         Other training formats : Traditional training 2 1.00  0.63   0.63      .     .     .        .
+                        Other training formats : Video 0    0  0.80      .   0.80     .     .        .
+              Other training formats : Virtual reality 0    0  0.56      .   0.56     .     .        .
+        Peer-assisted learning : Precourse preparation 0    0 -3.73      .  -3.73     .     .        .
+    Peer-assisted learning : Simulation-based training 0    0 -0.60      .  -0.60     .     .        .
+            Peer-assisted learning : Teamwork training 0    0 -1.20      .  -1.20     .     .        .
+         Peer-assisted learning : Traditional training 1 1.00  0.04   0.04      .     .     .        .
+                        Peer-assisted learning : Video 0    0  0.21      .   0.21     .     .        .
+              Peer-assisted learning : Virtual reality 0    0 -0.03      .  -0.03     .     .        .
+     Precourse preparation : Simulation-based training 0    0  3.13      .   3.13     .     .        .
+             Precourse preparation : Teamwork training 0    0  2.53      .   2.53     .     .        .
+          Precourse preparation : Traditional training 1 1.00  3.77   3.77      .     .     .        .
+                         Precourse preparation : Video 0    0  3.94      .   3.94     .     .        .
+               Precourse preparation : Virtual reality 0    0  3.70      .   3.70     .     .        .
+         Simulation-based training : Teamwork training 0    0 -0.60      .  -0.60     .     .        .
+      Simulation-based training : Traditional training 9 1.00  0.64   0.65      .     .     .        .
+                     Simulation-based training : Video 0    0  0.81      .   0.81     .     .        .
+           Simulation-based training : Virtual reality 0    0  0.57      .   0.57     .     .        .
+              Teamwork training : Traditional training 1 1.00  1.24   1.24      .     .     .        .
+                             Teamwork training : Video 0    0  1.41      .   1.41     .     .        .
+                   Teamwork training : Virtual reality 0    0  1.17      .   1.17     .     .        .
+                          Video : Traditional training 2 0.73 -0.17  -0.02  -0.58  0.55  1.63   0.1023
+                Virtual reality : Traditional training 3 0.96  0.07   0.05   0.60 -0.55 -1.63   0.1023
+                               Video : Virtual reality 1 0.31 -0.24  -0.62  -0.07 -0.55 -1.63   0.1023
+
+Random effects model: 
+
+                                            comparison k prop   nma direct indir.  Diff     z p-value
+                Computer-based simulation : Debriefing 0    0 -0.25      .  -0.25     .     .       .
+           Computer-based simulation : Feedback device 0    0 -0.73      .  -0.73     .     .       .
+         Computer-based simulation : Flipped classroom 0    0 -0.07      .  -0.07     .     .       .
+    Computer-based simulation : High-fidelity manikins 0    0 -0.77      .  -0.77     .     .       .
+      Computer-based simulation : Interactive learning 0    0 -0.32      .  -0.32     .     .       .
+           Computer-based simulation : Online learning 0    0 -0.29      .  -0.29     .     .       .
+    Computer-based simulation : Other training formats 0    0  0.05      .   0.05     .     .       .
+    Computer-based simulation : Peer-assisted learning 0    0  0.71      .   0.71     .     .       .
+     Computer-based simulation : Precourse preparation 0    0 -3.03      .  -3.03     .     .       .
+ Computer-based simulation : Simulation-based training 1 0.78 -0.41   0.05  -2.05  2.11  1.17  0.2408
+         Computer-based simulation : Teamwork training 0    0 -0.50      .  -0.50     .     .       .
+      Computer-based simulation : Traditional training 1 0.78  0.74   0.28   2.39 -2.11 -1.17  0.2408
+                     Computer-based simulation : Video 0    0  0.88      .   0.88     .     .       .
+           Computer-based simulation : Virtual reality 0    0  0.72      .   0.72     .     .       .
+                          Debriefing : Feedback device 0    0 -0.48      .  -0.48     .     .       .
+                        Debriefing : Flipped classroom 0    0  0.18      .   0.18     .     .       .
+                   Debriefing : High-fidelity manikins 0    0 -0.53      .  -0.53     .     .       .
+                     Debriefing : Interactive learning 0    0 -0.08      .  -0.08     .     .       .
+                          Debriefing : Online learning 0    0 -0.05      .  -0.05     .     .       .
+                   Debriefing : Other training formats 0    0  0.29      .   0.29     .     .       .
+                   Debriefing : Peer-assisted learning 0    0  0.95      .   0.95     .     .       .
+                    Debriefing : Precourse preparation 0    0 -2.78      .  -2.78     .     .       .
+                Debriefing : Simulation-based training 0    0 -0.16      .  -0.16     .     .       .
+                        Debriefing : Teamwork training 0    0 -0.25      .  -0.25     .     .       .
+                     Debriefing : Traditional training 1 1.00  0.99   0.99      .     .     .       .
+                                    Debriefing : Video 0    0  1.13      .   1.13     .     .       .
+                          Debriefing : Virtual reality 0    0  0.97      .   0.97     .     .       .
+                   Feedback device : Flipped classroom 0    0  0.66      .   0.66     .     .       .
+              Feedback device : High-fidelity manikins 0    0 -0.05      .  -0.05     .     .       .
+                Feedback device : Interactive learning 0    0  0.40      .   0.40     .     .       .
+                     Feedback device : Online learning 0    0  0.43      .   0.43     .     .       .
+              Feedback device : Other training formats 0    0  0.77      .   0.77     .     .       .
+              Feedback device : Peer-assisted learning 0    0  1.43      .   1.43     .     .       .
+               Feedback device : Precourse preparation 0    0 -2.30      .  -2.30     .     .       .
+           Feedback device : Simulation-based training 0    0  0.32      .   0.32     .     .       .
+                   Feedback device : Teamwork training 0    0  0.23      .   0.23     .     .       .
+                Feedback device : Traditional training 1 1.00  1.47   1.47      .     .     .       .
+                               Feedback device : Video 0    0  1.61      .   1.61     .     .       .
+                     Feedback device : Virtual reality 0    0  1.45      .   1.45     .     .       .
+            Flipped classroom : High-fidelity manikins 0    0 -0.70      .  -0.70     .     .       .
+              Flipped classroom : Interactive learning 0    0 -0.25      .  -0.25     .     .       .
+                   Flipped classroom : Online learning 0    0 -0.22      .  -0.22     .     .       .
+            Flipped classroom : Other training formats 0    0  0.12      .   0.12     .     .       .
+            Flipped classroom : Peer-assisted learning 0    0  0.78      .   0.78     .     .       .
+             Flipped classroom : Precourse preparation 0    0 -2.96      .  -2.96     .     .       .
+         Flipped classroom : Simulation-based training 0    0 -0.34      .  -0.34     .     .       .
+                 Flipped classroom : Teamwork training 0    0 -0.43      .  -0.43     .     .       .
+              Flipped classroom : Traditional training 3 1.00  0.81   0.81      .     .     .       .
+                             Flipped classroom : Video 0    0  0.95      .   0.95     .     .       .
+                   Flipped classroom : Virtual reality 0    0  0.79      .   0.79     .     .       .
+         High-fidelity manikins : Interactive learning 0    0  0.45      .   0.45     .     .       .
+              High-fidelity manikins : Online learning 0    0  0.48      .   0.48     .     .       .
+       High-fidelity manikins : Other training formats 0    0  0.82      .   0.82     .     .       .
+       High-fidelity manikins : Peer-assisted learning 0    0  1.48      .   1.48     .     .       .
+        High-fidelity manikins : Precourse preparation 0    0 -2.26      .  -2.26     .     .       .
+    High-fidelity manikins : Simulation-based training 0    0  0.36      .   0.36     .     .       .
+            High-fidelity manikins : Teamwork training 0    0  0.28      .   0.28     .     .       .
+         High-fidelity manikins : Traditional training 5 1.00  1.52   1.52      .     .     .       .
+                        High-fidelity manikins : Video 0    0  1.65      .   1.65     .     .       .
+              High-fidelity manikins : Virtual reality 0    0  1.49      .   1.49     .     .       .
+                Interactive learning : Online learning 0    0  0.03      .   0.03     .     .       .
+         Interactive learning : Other training formats 0    0  0.37      .   0.37     .     .       .
+         Interactive learning : Peer-assisted learning 0    0  1.03      .   1.03     .     .       .
+          Interactive learning : Precourse preparation 0    0 -2.70      .  -2.70     .     .       .
+      Interactive learning : Simulation-based training 0    0 -0.09      .  -0.09     .     .       .
+              Interactive learning : Teamwork training 0    0 -0.17      .  -0.17     .     .       .
+           Interactive learning : Traditional training 7 1.00  1.07   1.07      .     .     .       .
+                          Interactive learning : Video 0    0  1.20      .   1.20     .     .       .
+                Interactive learning : Virtual reality 0    0  1.05      .   1.05     .     .       .
+              Online learning : Other training formats 0    0  0.34      .   0.34     .     .       .
+              Online learning : Peer-assisted learning 0    0  1.00      .   1.00     .     .       .
+               Online learning : Precourse preparation 0    0 -2.73      .  -2.73     .     .       .
+           Online learning : Simulation-based training 0    0 -0.12      .  -0.12     .     .       .
+                   Online learning : Teamwork training 0    0 -0.20      .  -0.20     .     .       .
+                Online learning : Traditional training 4 1.00  1.04   1.04      .     .     .       .
+                               Online learning : Video 0    0  1.17      .   1.17     .     .       .
+                     Online learning : Virtual reality 0    0  1.02      .   1.02     .     .       .
+       Other training formats : Peer-assisted learning 0    0  0.66      .   0.66     .     .       .
+        Other training formats : Precourse preparation 0    0 -3.08      .  -3.08     .     .       .
+    Other training formats : Simulation-based training 0    0 -0.46      .  -0.46     .     .       .
+            Other training formats : Teamwork training 0    0 -0.54      .  -0.54     .     .       .
+         Other training formats : Traditional training 2 1.00  0.70   0.70      .     .     .       .
+                        Other training formats : Video 0    0  0.83      .   0.83     .     .       .
+              Other training formats : Virtual reality 0    0  0.68      .   0.68     .     .       .
+        Peer-assisted learning : Precourse preparation 0    0 -3.73      .  -3.73     .     .       .
+    Peer-assisted learning : Simulation-based training 0    0 -1.12      .  -1.12     .     .       .
+            Peer-assisted learning : Teamwork training 0    0 -1.20      .  -1.20     .     .       .
+         Peer-assisted learning : Traditional training 1 1.00  0.04   0.04      .     .     .       .
+                        Peer-assisted learning : Video 0    0  0.17      .   0.17     .     .       .
+              Peer-assisted learning : Virtual reality 0    0  0.02      .   0.02     .     .       .
+     Precourse preparation : Simulation-based training 0    0  2.62      .   2.62     .     .       .
+             Precourse preparation : Teamwork training 0    0  2.53      .   2.53     .     .       .
+          Precourse preparation : Traditional training 1 1.00  3.77   3.77      .     .     .       .
+                         Precourse preparation : Video 0    0  3.91      .   3.91     .     .       .
+               Precourse preparation : Virtual reality 0    0  3.75      .   3.75     .     .       .
+         Simulation-based training : Teamwork training 0    0 -0.09      .  -0.09     .     .       .
+      Simulation-based training : Traditional training 9 1.00  1.15   1.16      .     .     .       .
+                     Simulation-based training : Video 0    0  1.29      .   1.29     .     .       .
+           Simulation-based training : Virtual reality 0    0  1.13      .   1.13     .     .       .
+              Teamwork training : Traditional training 1 1.00  1.24   1.24      .     .     .       .
+                             Teamwork training : Video 0    0  1.38      .   1.38     .     .       .
+                   Teamwork training : Virtual reality 0    0  1.22      .   1.22     .     .       .
+                          Video : Traditional training 2 0.73 -0.14   0.09  -0.75  0.84  0.71  0.4792
+                Virtual reality : Traditional training 3 0.83  0.02  -0.12   0.71 -0.84 -0.71  0.4792
+                               Video : Virtual reality 1 0.44 -0.16  -0.62   0.21 -0.84 -0.71  0.4792
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

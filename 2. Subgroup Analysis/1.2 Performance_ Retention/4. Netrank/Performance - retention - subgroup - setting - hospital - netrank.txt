@@ -1,0 +1,16 @@
+                          P-score (common) P-score (random)
+Other training formats              0.9654           0.8480
+High-fidelity manikins              0.8899           0.8037
+Simulation-based training           0.7220           0.7645
+Online learning                     0.7655           0.7388
+Self-learning                       0.8471           0.6959
+Low-fidelity manikins               0.6531           0.6157
+Booster training                    0.5163           0.5463
+Instructor-led teaching             0.6375           0.5123
+Deliberate practice                 0.3273           0.4113
+Spaced learning                     0.0284           0.4093
+Feedback device                     0.2817           0.3813
+No intervention                     0.3871           0.3663
+Traditional training                0.2003           0.2038
+Video                               0.2088           0.1542
+Virtual reality                     0.0695           0.0485

@@ -1,0 +1,292 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                          comparison k prop  nma direct indir.   RoR     z p-value
+        Booster training : Computer-based simulation 0    0 0.63      .   0.63     .     .       .
+              Booster training : Deliberate practice 0    0 0.60      .   0.60     .     .       .
+                  Booster training : Feedback device 0    0 0.49      .   0.49     .     .       .
+                Booster training : Flipped classroom 0    0 1.13      .   1.13     .     .       .
+           Booster training : High-fidelity manikins 0    0 0.84      .   0.84     .     .       .
+                  Booster training : Hybrid learning 0    0 1.14      .   1.14     .     .       .
+          Booster training : Instructor-led teaching 0    0 1.39      .   1.39     .     .       .
+             Booster training : Interactive learning 0    0 0.39      .   0.39     .     .       .
+            Booster training : Low-fidelity manikins 0    0 0.67      .   0.67     .     .       .
+                  Booster training : No intervention 3 0.95 3.09   2.93   8.28  0.35 -1.39  0.1660
+                  Booster training : Online learning 0    0 0.70      .   0.70     .     .       .
+           Booster training : Other training formats 0    0 3.35      .   3.35     .     .       .
+                    Booster training : Self-learning 0    0 0.78      .   0.78     .     .       .
+             Booster training : Traditional training 1 0.82 1.44   1.74   0.62  2.82  1.39  0.1660
+                            Booster training : Video 0    0 1.13      .   1.13     .     .       .
+                  Booster training : Virtual reality 0    0 0.44      .   0.44     .     .       .
+     Computer-based simulation : Deliberate practice 0    0 0.96      .   0.96     .     .       .
+         Computer-based simulation : Feedback device 0    0 0.78      .   0.78     .     .       .
+       Computer-based simulation : Flipped classroom 0    0 1.80      .   1.80     .     .       .
+  Computer-based simulation : High-fidelity manikins 0    0 1.34      .   1.34     .     .       .
+         Computer-based simulation : Hybrid learning 0    0 1.82      .   1.82     .     .       .
+ Computer-based simulation : Instructor-led teaching 0    0 2.22      .   2.22     .     .       .
+    Computer-based simulation : Interactive learning 0    0 0.62      .   0.62     .     .       .
+   Computer-based simulation : Low-fidelity manikins 0    0 1.07      .   1.07     .     .       .
+         Computer-based simulation : No intervention 0    0 4.91      .   4.91     .     .       .
+         Computer-based simulation : Online learning 0    0 1.11      .   1.11     .     .       .
+  Computer-based simulation : Other training formats 0    0 5.33      .   5.33     .     .       .
+           Computer-based simulation : Self-learning 0    0 1.24      .   1.24     .     .       .
+    Computer-based simulation : Traditional training 1 1.00 2.29   2.29      .     .     .       .
+                   Computer-based simulation : Video 0    0 1.80      .   1.80     .     .       .
+         Computer-based simulation : Virtual reality 0    0 0.71      .   0.71     .     .       .
+               Deliberate practice : Feedback device 0    0 0.82      .   0.82     .     .       .
+             Deliberate practice : Flipped classroom 0    0 1.88      .   1.88     .     .       .
+        Deliberate practice : High-fidelity manikins 0    0 1.40      .   1.40     .     .       .
+               Deliberate practice : Hybrid learning 0    0 1.90      .   1.90     .     .       .
+       Deliberate practice : Instructor-led teaching 0    0 2.32      .   2.32     .     .       .
+          Deliberate practice : Interactive learning 0    0 0.65      .   0.65     .     .       .
+         Deliberate practice : Low-fidelity manikins 0    0 1.12      .   1.12     .     .       .
+               Deliberate practice : No intervention 0    0 5.14      .   5.14     .     .       .
+               Deliberate practice : Online learning 0    0 1.16      .   1.16     .     .       .
+        Deliberate practice : Other training formats 0    0 5.58      .   5.58     .     .       .
+                 Deliberate practice : Self-learning 0    0 1.30      .   1.30     .     .       .
+          Deliberate practice : Traditional training 1 1.00 2.40   2.40      .     .     .       .
+                         Deliberate practice : Video 0    0 1.88      .   1.88     .     .       .
+               Deliberate practice : Virtual reality 0    0 0.74      .   0.74     .     .       .
+                 Feedback device : Flipped classroom 0    0 2.30      .   2.30     .     .       .
+            Feedback device : High-fidelity manikins 0    0 1.71      .   1.71     .     .       .
+                   Feedback device : Hybrid learning 0    0 2.33      .   2.33     .     .       .
+           Feedback device : Instructor-led teaching 0    0 2.84      .   2.84     .     .       .
+              Feedback device : Interactive learning 0    0 0.79      .   0.79     .     .       .
+             Feedback device : Low-fidelity manikins 0    0 1.37      .   1.37     .     .       .
+                   Feedback device : No intervention 0    0 6.30      .   6.30     .     .       .
+                   Feedback device : Online learning 0    0 1.42      .   1.42     .     .       .
+            Feedback device : Other training formats 0    0 6.83      .   6.83     .     .       .
+                     Feedback device : Self-learning 0    0 1.59      .   1.59     .     .       .
+              Feedback device : Traditional training 1 0.53 2.94   0.87  11.69  0.07 -3.38  0.0007
+                             Feedback device : Video 1 0.86 2.30   3.29   0.25 13.42  3.38  0.0007
+                   Feedback device : Virtual reality 0    0 0.90      .   0.90     .     .       .
+          Flipped classroom : High-fidelity manikins 0    0 0.74      .   0.74     .     .       .
+                 Flipped classroom : Hybrid learning 0    0 1.01      .   1.01     .     .       .
+         Flipped classroom : Instructor-led teaching 0    0 1.23      .   1.23     .     .       .
+            Flipped classroom : Interactive learning 0    0 0.34      .   0.34     .     .       .
+           Flipped classroom : Low-fidelity manikins 0    0 0.59      .   0.59     .     .       .
+                 Flipped classroom : No intervention 0    0 2.73      .   2.73     .     .       .
+                 Flipped classroom : Online learning 0    0 0.62      .   0.62     .     .       .
+          Flipped classroom : Other training formats 0    0 2.96      .   2.96     .     .       .
+                   Flipped classroom : Self-learning 0    0 0.69      .   0.69     .     .       .
+            Flipped classroom : Traditional training 1 1.00 1.28   1.28      .     .     .       .
+                           Flipped classroom : Video 0    0 1.00      .   1.00     .     .       .
+                 Flipped classroom : Virtual reality 0    0 0.39      .   0.39     .     .       .
+            High-fidelity manikins : Hybrid learning 0    0 1.36      .   1.36     .     .       .
+    High-fidelity manikins : Instructor-led teaching 0    0 1.66      .   1.66     .     .       .
+       High-fidelity manikins : Interactive learning 0    0 0.46      .   0.46     .     .       .
+      High-fidelity manikins : Low-fidelity manikins 2 1.00 0.80   0.80      .     .     .       .
+            High-fidelity manikins : No intervention 0    0 3.67      .   3.67     .     .       .
+            High-fidelity manikins : Online learning 0    0 0.83      .   0.83     .     .       .
+     High-fidelity manikins : Other training formats 0    0 3.99      .   3.99     .     .       .
+              High-fidelity manikins : Self-learning 0    0 0.93      .   0.93     .     .       .
+       High-fidelity manikins : Traditional training 2 1.00 1.71   1.71      .     .     .       .
+                      High-fidelity manikins : Video 0    0 1.34      .   1.34     .     .       .
+            High-fidelity manikins : Virtual reality 0    0 0.53      .   0.53     .     .       .
+           Hybrid learning : Instructor-led teaching 0    0 1.22      .   1.22     .     .       .
+              Hybrid learning : Interactive learning 0    0 0.34      .   0.34     .     .       .
+             Hybrid learning : Low-fidelity manikins 0    0 0.59      .   0.59     .     .       .
+                   Hybrid learning : No intervention 0    0 2.70      .   2.70     .     .       .
+                   Hybrid learning : Online learning 0    0 0.61      .   0.61     .     .       .
+            Hybrid learning : Other training formats 0    0 2.93      .   2.93     .     .       .
+                     Hybrid learning : Self-learning 1 0.46 0.68   0.66   0.71  0.93 -0.18  0.8554
+              Hybrid learning : Traditional training 3 0.92 1.26   1.24   1.54  0.81 -0.38  0.7063
+                             Hybrid learning : Video 0    0 0.99      .   0.99     .     .       .
+                   Hybrid learning : Virtual reality 0    0 0.39      .   0.39     .     .       .
+      Instructor-led teaching : Interactive learning 0    0 0.28      .   0.28     .     .       .
+     Instructor-led teaching : Low-fidelity manikins 0    0 0.48      .   0.48     .     .       .
+           Instructor-led teaching : No intervention 0    0 2.22      .   2.22     .     .       .
+           Instructor-led teaching : Online learning 0    0 0.50      .   0.50     .     .       .
+    Instructor-led teaching : Other training formats 0    0 2.40      .   2.40     .     .       .
+             Instructor-led teaching : Self-learning 3 1.00 0.56   0.56      .     .     .       .
+      Instructor-led teaching : Traditional training 0    0 1.03      .   1.03     .     .       .
+                     Instructor-led teaching : Video 0    0 0.81      .   0.81     .     .       .
+           Instructor-led teaching : Virtual reality 0    0 0.32      .   0.32     .     .       .
+        Interactive learning : Low-fidelity manikins 0    0 1.72      .   1.72     .     .       .
+              Interactive learning : No intervention 0    0 7.94      .   7.94     .     .       .
+              Interactive learning : Online learning 0    0 1.79      .   1.79     .     .       .
+       Interactive learning : Other training formats 0    0 8.62      .   8.62     .     .       .
+                Interactive learning : Self-learning 0    0 2.01      .   2.01     .     .       .
+         Interactive learning : Traditional training 1 1.00 3.71   3.71      .     .     .       .
+                        Interactive learning : Video 0    0 2.91      .   2.91     .     .       .
+              Interactive learning : Virtual reality 0    0 1.14      .   1.14     .     .       .
+             Low-fidelity manikins : No intervention 0    0 4.61      .   4.61     .     .       .
+             Low-fidelity manikins : Online learning 0    0 1.04      .   1.04     .     .       .
+      Low-fidelity manikins : Other training formats 0    0 5.00      .   5.00     .     .       .
+               Low-fidelity manikins : Self-learning 0    0 1.17      .   1.17     .     .       .
+        Low-fidelity manikins : Traditional training 0    0 2.15      .   2.15     .     .       .
+                       Low-fidelity manikins : Video 0    0 1.69      .   1.69     .     .       .
+             Low-fidelity manikins : Virtual reality 0    0 0.66      .   0.66     .     .       .
+                   No intervention : Online learning 1 0.26 0.23   0.17   0.25  0.66 -0.49  0.6249
+            No intervention : Other training formats 0    0 1.08      .   1.08     .     .       .
+                     No intervention : Self-learning 0    0 0.25      .   0.25     .     .       .
+              No intervention : Traditional training 1 0.13 0.47   0.10   0.59  0.16 -1.93  0.0540
+                             No intervention : Video 0    0 0.37      .   0.37     .     .       .
+                   No intervention : Virtual reality 0    0 0.14      .   0.14     .     .       .
+            Online learning : Other training formats 0    0 4.80      .   4.80     .     .       .
+                     Online learning : Self-learning 0    0 1.12      .   1.12     .     .       .
+              Online learning : Traditional training 4 0.96 2.07   1.94   9.67  0.20 -1.39  0.1660
+                             Online learning : Video 0    0 1.62      .   1.62     .     .       .
+                   Online learning : Virtual reality 0    0 0.64      .   0.64     .     .       .
+              Other training formats : Self-learning 0    0 0.23      .   0.23     .     .       .
+       Other training formats : Traditional training 1 1.00 0.43   0.43      .     .     .       .
+                      Other training formats : Video 0    0 0.34      .   0.34     .     .       .
+            Other training formats : Virtual reality 0    0 0.13      .   0.13     .     .       .
+                Self-learning : Traditional training 6 0.96 1.84   1.80   3.57  0.50 -0.95  0.3411
+                               Self-learning : Video 0    0 1.45      .   1.45     .     .       .
+                     Self-learning : Virtual reality 0    0 0.57      .   0.57     .     .       .
+                        Video : Traditional training 1 0.61 1.28   3.55   0.26 13.42  3.38  0.0007
+              Virtual reality : Traditional training 1 1.00 3.25   3.25      .     .     .       .
+                             Video : Virtual reality 0    0 0.39      .   0.39     .     .       .
+
+Random effects model: 
+
+                                          comparison k prop   nma direct indir.   RoR     z p-value
+        Booster training : Computer-based simulation 0    0  0.48      .   0.48     .     .       .
+              Booster training : Deliberate practice 0    0  0.46      .   0.46     .     .       .
+                  Booster training : Feedback device 0    0  0.49      .   0.49     .     .       .
+                Booster training : Flipped classroom 0    0  0.86      .   0.86     .     .       .
+           Booster training : High-fidelity manikins 0    0  0.47      .   0.47     .     .       .
+                  Booster training : Hybrid learning 0    0  0.98      .   0.98     .     .       .
+          Booster training : Instructor-led teaching 0    0  1.58      .   1.58     .     .       .
+             Booster training : Interactive learning 0    0  0.30      .   0.30     .     .       .
+            Booster training : Low-fidelity manikins 0    0  0.51      .   0.51     .     .       .
+                  Booster training : No intervention 3 0.87  3.75   3.22  10.78  0.30 -0.86  0.3908
+                  Booster training : Online learning 0    0  0.72      .   0.72     .     .       .
+           Booster training : Other training formats 0    0  2.56      .   2.56     .     .       .
+                    Booster training : Self-learning 0    0  0.88      .   0.88     .     .       .
+             Booster training : Traditional training 1 0.62  1.10   1.74   0.52  3.35  0.86  0.3908
+                            Booster training : Video 0    0  0.77      .   0.77     .     .       .
+                  Booster training : Virtual reality 0    0  0.34      .   0.34     .     .       .
+     Computer-based simulation : Deliberate practice 0    0  0.96      .   0.96     .     .       .
+         Computer-based simulation : Feedback device 0    0  1.02      .   1.02     .     .       .
+       Computer-based simulation : Flipped classroom 0    0  1.80      .   1.80     .     .       .
+  Computer-based simulation : High-fidelity manikins 0    0  0.98      .   0.98     .     .       .
+         Computer-based simulation : Hybrid learning 0    0  2.05      .   2.05     .     .       .
+ Computer-based simulation : Instructor-led teaching 0    0  3.29      .   3.29     .     .       .
+    Computer-based simulation : Interactive learning 0    0  0.62      .   0.62     .     .       .
+   Computer-based simulation : Low-fidelity manikins 0    0  1.07      .   1.07     .     .       .
+         Computer-based simulation : No intervention 0    0  7.81      .   7.81     .     .       .
+         Computer-based simulation : Online learning 0    0  1.50      .   1.50     .     .       .
+  Computer-based simulation : Other training formats 0    0  5.33      .   5.33     .     .       .
+           Computer-based simulation : Self-learning 0    0  1.84      .   1.84     .     .       .
+    Computer-based simulation : Traditional training 1 1.00  2.29   2.29      .     .     .       .
+                   Computer-based simulation : Video 0    0  1.59      .   1.59     .     .       .
+         Computer-based simulation : Virtual reality 0    0  0.71      .   0.71     .     .       .
+               Deliberate practice : Feedback device 0    0  1.07      .   1.07     .     .       .
+             Deliberate practice : Flipped classroom 0    0  1.88      .   1.88     .     .       .
+        Deliberate practice : High-fidelity manikins 0    0  1.03      .   1.03     .     .       .
+               Deliberate practice : Hybrid learning 0    0  2.14      .   2.14     .     .       .
+       Deliberate practice : Instructor-led teaching 0    0  3.44      .   3.44     .     .       .
+          Deliberate practice : Interactive learning 0    0  0.65      .   0.65     .     .       .
+         Deliberate practice : Low-fidelity manikins 0    0  1.12      .   1.12     .     .       .
+               Deliberate practice : No intervention 0    0  8.17      .   8.17     .     .       .
+               Deliberate practice : Online learning 0    0  1.57      .   1.57     .     .       .
+        Deliberate practice : Other training formats 0    0  5.58      .   5.58     .     .       .
+                 Deliberate practice : Self-learning 0    0  1.92      .   1.92     .     .       .
+          Deliberate practice : Traditional training 1 1.00  2.40   2.40      .     .     .       .
+                         Deliberate practice : Video 0    0  1.67      .   1.67     .     .       .
+               Deliberate practice : Virtual reality 0    0  0.74      .   0.74     .     .       .
+                 Feedback device : Flipped classroom 0    0  1.76      .   1.76     .     .       .
+            Feedback device : High-fidelity manikins 0    0  0.96      .   0.96     .     .       .
+                   Feedback device : Hybrid learning 0    0  2.01      .   2.01     .     .       .
+           Feedback device : Instructor-led teaching 0    0  3.22      .   3.22     .     .       .
+              Feedback device : Interactive learning 0    0  0.61      .   0.61     .     .       .
+             Feedback device : Low-fidelity manikins 0    0  1.04      .   1.04     .     .       .
+                   Feedback device : No intervention 0    0  7.65      .   7.65     .     .       .
+                   Feedback device : Online learning 0    0  1.47      .   1.47     .     .       .
+            Feedback device : Other training formats 0    0  5.22      .   5.22     .     .       .
+                     Feedback device : Self-learning 0    0  1.80      .   1.80     .     .       .
+              Feedback device : Traditional training 1 0.64  2.25   0.87  11.69  0.07 -1.63  0.1024
+                             Feedback device : Video 1 0.71  1.56   3.29   0.25 13.42  1.63  0.1024
+                   Feedback device : Virtual reality 0    0  0.69      .   0.69     .     .       .
+          Flipped classroom : High-fidelity manikins 0    0  0.55      .   0.55     .     .       .
+                 Flipped classroom : Hybrid learning 0    0  1.14      .   1.14     .     .       .
+         Flipped classroom : Instructor-led teaching 0    0  1.83      .   1.83     .     .       .
+            Flipped classroom : Interactive learning 0    0  0.34      .   0.34     .     .       .
+           Flipped classroom : Low-fidelity manikins 0    0  0.59      .   0.59     .     .       .
+                 Flipped classroom : No intervention 0    0  4.34      .   4.34     .     .       .
+                 Flipped classroom : Online learning 0    0  0.83      .   0.83     .     .       .
+          Flipped classroom : Other training formats 0    0  2.96      .   2.96     .     .       .
+                   Flipped classroom : Self-learning 0    0  1.02      .   1.02     .     .       .
+            Flipped classroom : Traditional training 1 1.00  1.28   1.28      .     .     .       .
+                           Flipped classroom : Video 0    0  0.89      .   0.89     .     .       .
+                 Flipped classroom : Virtual reality 0    0  0.39      .   0.39     .     .       .
+            High-fidelity manikins : Hybrid learning 0    0  2.09      .   2.09     .     .       .
+    High-fidelity manikins : Instructor-led teaching 0    0  3.35      .   3.35     .     .       .
+       High-fidelity manikins : Interactive learning 0    0  0.63      .   0.63     .     .       .
+      High-fidelity manikins : Low-fidelity manikins 2 1.00  1.09   1.09      .     .     .       .
+            High-fidelity manikins : No intervention 0    0  7.95      .   7.95     .     .       .
+            High-fidelity manikins : Online learning 0    0  1.53      .   1.53     .     .       .
+     High-fidelity manikins : Other training formats 0    0  5.43      .   5.43     .     .       .
+              High-fidelity manikins : Self-learning 0    0  1.87      .   1.87     .     .       .
+       High-fidelity manikins : Traditional training 2 1.00  2.34   2.34      .     .     .       .
+                      High-fidelity manikins : Video 0    0  1.62      .   1.62     .     .       .
+            High-fidelity manikins : Virtual reality 0    0  0.72      .   0.72     .     .       .
+           Hybrid learning : Instructor-led teaching 0    0  1.60      .   1.60     .     .       .
+              Hybrid learning : Interactive learning 0    0  0.30      .   0.30     .     .       .
+             Hybrid learning : Low-fidelity manikins 0    0  0.52      .   0.52     .     .       .
+                   Hybrid learning : No intervention 0    0  3.81      .   3.81     .     .       .
+                   Hybrid learning : Online learning 0    0  0.73      .   0.73     .     .       .
+            Hybrid learning : Other training formats 0    0  2.60      .   2.60     .     .       .
+                     Hybrid learning : Self-learning 1 0.44  0.90   0.66   1.14  0.58 -0.48  0.6308
+              Hybrid learning : Traditional training 3 0.92  1.12   1.18   0.58  2.04  0.40  0.6892
+                             Hybrid learning : Video 0    0  0.78      .   0.78     .     .       .
+                   Hybrid learning : Virtual reality 0    0  0.34      .   0.34     .     .       .
+      Instructor-led teaching : Interactive learning 0    0  0.19      .   0.19     .     .       .
+     Instructor-led teaching : Low-fidelity manikins 0    0  0.32      .   0.32     .     .       .
+           Instructor-led teaching : No intervention 0    0  2.38      .   2.38     .     .       .
+           Instructor-led teaching : Online learning 0    0  0.46      .   0.46     .     .       .
+    Instructor-led teaching : Other training formats 0    0  1.62      .   1.62     .     .       .
+             Instructor-led teaching : Self-learning 3 1.00  0.56   0.56      .     .     .       .
+      Instructor-led teaching : Traditional training 0    0  0.70      .   0.70     .     .       .
+                     Instructor-led teaching : Video 0    0  0.48      .   0.48     .     .       .
+           Instructor-led teaching : Virtual reality 0    0  0.21      .   0.21     .     .       .
+        Interactive learning : Low-fidelity manikins 0    0  1.72      .   1.72     .     .       .
+              Interactive learning : No intervention 0    0 12.63      .  12.63     .     .       .
+              Interactive learning : Online learning 0    0  2.42      .   2.42     .     .       .
+       Interactive learning : Other training formats 0    0  8.62      .   8.62     .     .       .
+                Interactive learning : Self-learning 0    0  2.97      .   2.97     .     .       .
+         Interactive learning : Traditional training 1 1.00  3.71   3.71      .     .     .       .
+                        Interactive learning : Video 0    0  2.58      .   2.58     .     .       .
+              Interactive learning : Virtual reality 0    0  1.14      .   1.14     .     .       .
+             Low-fidelity manikins : No intervention 0    0  7.33      .   7.33     .     .       .
+             Low-fidelity manikins : Online learning 0    0  1.41      .   1.41     .     .       .
+      Low-fidelity manikins : Other training formats 0    0  5.00      .   5.00     .     .       .
+               Low-fidelity manikins : Self-learning 0    0  1.72      .   1.72     .     .       .
+        Low-fidelity manikins : Traditional training 0    0  2.15      .   2.15     .     .       .
+                       Low-fidelity manikins : Video 0    0  1.50      .   1.50     .     .       .
+             Low-fidelity manikins : Virtual reality 0    0  0.66      .   0.66     .     .       .
+                   No intervention : Online learning 1 0.50  0.19   0.17   0.22  0.75 -0.18  0.8534
+            No intervention : Other training formats 0    0  0.68      .   0.68     .     .       .
+                     No intervention : Self-learning 0    0  0.24      .   0.24     .     .       .
+              No intervention : Traditional training 1 0.35  0.29   0.10   0.53  0.18 -1.17  0.2429
+                             No intervention : Video 0    0  0.20      .   0.20     .     .       .
+                   No intervention : Virtual reality 0    0  0.09      .   0.09     .     .       .
+            Online learning : Other training formats 0    0  3.56      .   3.56     .     .       .
+                     Online learning : Self-learning 0    0  1.22      .   1.22     .     .       .
+              Online learning : Traditional training 4 0.96  1.53   1.41  11.10  0.13 -0.86  0.3908
+                             Online learning : Video 0    0  1.06      .   1.06     .     .       .
+                   Online learning : Virtual reality 0    0  0.47      .   0.47     .     .       .
+              Other training formats : Self-learning 0    0  0.34      .   0.34     .     .       .
+       Other training formats : Traditional training 1 1.00  0.43   0.43      .     .     .       .
+                      Other training formats : Video 0    0  0.30      .   0.30     .     .       .
+            Other training formats : Virtual reality 0    0  0.13      .   0.13     .     .       .
+                Self-learning : Traditional training 6 0.96  1.25   1.21   2.62  0.46 -0.39  0.6948
+                               Self-learning : Video 0    0  0.87      .   0.87     .     .       .
+                     Self-learning : Virtual reality 0    0  0.38      .   0.38     .     .       .
+                        Video : Traditional training 1 0.65  1.44   3.55   0.26 13.42  1.63  0.1024
+              Virtual reality : Traditional training 1 1.00  3.25   3.25      .     .     .       .
+                             Video : Virtual reality 0    0  0.44      .   0.44     .     .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (OR) in network meta-analysis
+ direct     - Estimated treatment effect (OR) derived from direct evidence
+ indir.     - Estimated treatment effect (OR) derived from indirect evidence
+ RoR        - Ratio of Ratios (direct versus indirect)
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

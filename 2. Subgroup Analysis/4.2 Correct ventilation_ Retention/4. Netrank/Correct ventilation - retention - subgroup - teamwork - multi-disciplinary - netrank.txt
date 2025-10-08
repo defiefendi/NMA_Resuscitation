@@ -1,0 +1,5 @@
+                     P-score (common) P-score (random)
+Video                          0.8370           0.8370
+Spaced learning                0.6302           0.6302
+Feedback device                0.3259           0.3259
+Traditional training           0.2069           0.2069

@@ -1,0 +1,92 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                         comparison k prop   nma direct indir. Diff z p-value
+                     Debriefing : Flipped classroom 0    0  0.36      .   0.36    . .       .
+                Debriefing : High-fidelity manikins 0    0 -0.35      .  -0.35    . .       .
+                  Debriefing : Interactive learning 0    0  0.21      .   0.21    . .       .
+                       Debriefing : Online learning 0    0 -0.59      .  -0.59    . .       .
+                 Debriefing : Precourse preparation 0    0 -1.37      .  -1.37    . .       .
+             Debriefing : Simulation-based training 0    0  0.11      .   0.11    . .       .
+                  Debriefing : Traditional training 1 1.00  1.23   1.23      .    . .       .
+                       Debriefing : Virtual reality 0    0  0.58      .   0.58    . .       .
+         Flipped classroom : High-fidelity manikins 0    0 -0.71      .  -0.71    . .       .
+           Flipped classroom : Interactive learning 0    0 -0.16      .  -0.16    . .       .
+                Flipped classroom : Online learning 0    0 -0.96      .  -0.96    . .       .
+          Flipped classroom : Precourse preparation 0    0 -1.73      .  -1.73    . .       .
+      Flipped classroom : Simulation-based training 0    0 -0.25      .  -0.25    . .       .
+           Flipped classroom : Traditional training 1 1.00  0.87   0.87      .    . .       .
+                Flipped classroom : Virtual reality 0    0  0.22      .   0.22    . .       .
+      High-fidelity manikins : Interactive learning 0    0  0.55      .   0.55    . .       .
+           High-fidelity manikins : Online learning 0    0 -0.25      .  -0.25    . .       .
+     High-fidelity manikins : Precourse preparation 0    0 -1.02      .  -1.02    . .       .
+ High-fidelity manikins : Simulation-based training 0    0  0.46      .   0.46    . .       .
+      High-fidelity manikins : Traditional training 4 1.00  1.58   1.58      .    . .       .
+           High-fidelity manikins : Virtual reality 0    0  0.92      .   0.92    . .       .
+             Interactive learning : Online learning 0    0 -0.80      .  -0.80    . .       .
+       Interactive learning : Precourse preparation 0    0 -1.58      .  -1.58    . .       .
+   Interactive learning : Simulation-based training 0    0 -0.09      .  -0.09    . .       .
+        Interactive learning : Traditional training 2 1.00  1.03   1.03      .    . .       .
+             Interactive learning : Virtual reality 0    0  0.37      .   0.37    . .       .
+            Online learning : Precourse preparation 0    0 -0.78      .  -0.78    . .       .
+        Online learning : Simulation-based training 0    0  0.71      .   0.71    . .       .
+             Online learning : Traditional training 1 1.00  1.83   1.83      .    . .       .
+                  Online learning : Virtual reality 0    0  1.17      .   1.17    . .       .
+  Precourse preparation : Simulation-based training 0    0  1.48      .   1.48    . .       .
+       Precourse preparation : Traditional training 1 1.00  2.60   2.60      .    . .       .
+            Precourse preparation : Virtual reality 0    0  1.95      .   1.95    . .       .
+   Simulation-based training : Traditional training 1 1.00  1.12   1.12      .    . .       .
+        Simulation-based training : Virtual reality 0    0  0.46      .   0.46    . .       .
+             Virtual reality : Traditional training 2 1.00  0.65   0.65      .    . .       .
+
+Random effects model: 
+
+                                         comparison k prop   nma direct indir. Diff z p-value
+                     Debriefing : Flipped classroom 0    0  0.36      .   0.36    . .       .
+                Debriefing : High-fidelity manikins 0    0 -0.40      .  -0.40    . .       .
+                  Debriefing : Interactive learning 0    0 -0.59      .  -0.59    . .       .
+                       Debriefing : Online learning 0    0 -0.59      .  -0.59    . .       .
+                 Debriefing : Precourse preparation 0    0 -1.37      .  -1.37    . .       .
+             Debriefing : Simulation-based training 0    0  0.11      .   0.11    . .       .
+                  Debriefing : Traditional training 1 1.00  1.23   1.23      .    . .       .
+                       Debriefing : Virtual reality 0    0  0.53      .   0.53    . .       .
+         Flipped classroom : High-fidelity manikins 0    0 -0.77      .  -0.77    . .       .
+           Flipped classroom : Interactive learning 0    0 -0.95      .  -0.95    . .       .
+                Flipped classroom : Online learning 0    0 -0.96      .  -0.96    . .       .
+          Flipped classroom : Precourse preparation 0    0 -1.73      .  -1.73    . .       .
+      Flipped classroom : Simulation-based training 0    0 -0.25      .  -0.25    . .       .
+           Flipped classroom : Traditional training 1 1.00  0.87   0.87      .    . .       .
+                Flipped classroom : Virtual reality 0    0  0.16      .   0.16    . .       .
+      High-fidelity manikins : Interactive learning 0    0 -0.18      .  -0.18    . .       .
+           High-fidelity manikins : Online learning 0    0 -0.19      .  -0.19    . .       .
+     High-fidelity manikins : Precourse preparation 0    0 -0.97      .  -0.97    . .       .
+ High-fidelity manikins : Simulation-based training 0    0  0.52      .   0.52    . .       .
+      High-fidelity manikins : Traditional training 4 1.00  1.64   1.64      .    . .       .
+           High-fidelity manikins : Virtual reality 0    0  0.93      .   0.93    . .       .
+             Interactive learning : Online learning 0    0 -0.01      .  -0.01    . .       .
+       Interactive learning : Precourse preparation 0    0 -0.78      .  -0.78    . .       .
+   Interactive learning : Simulation-based training 0    0  0.70      .   0.70    . .       .
+        Interactive learning : Traditional training 2 1.00  1.82   1.82      .    . .       .
+             Interactive learning : Virtual reality 0    0  1.11      .   1.11    . .       .
+            Online learning : Precourse preparation 0    0 -0.78      .  -0.78    . .       .
+        Online learning : Simulation-based training 0    0  0.71      .   0.71    . .       .
+             Online learning : Traditional training 1 1.00  1.83   1.83      .    . .       .
+                  Online learning : Virtual reality 0    0  1.12      .   1.12    . .       .
+  Precourse preparation : Simulation-based training 0    0  1.48      .   1.48    . .       .
+       Precourse preparation : Traditional training 1 1.00  2.60   2.60      .    . .       .
+            Precourse preparation : Virtual reality 0    0  1.90      .   1.90    . .       .
+   Simulation-based training : Traditional training 1 1.00  1.12   1.12      .    . .       .
+        Simulation-based training : Virtual reality 0    0  0.41      .   0.41    . .       .
+             Virtual reality : Traditional training 2 1.00  0.71   0.71      .    . .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

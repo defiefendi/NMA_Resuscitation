@@ -1,0 +1,130 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                      comparison k prop   nma direct indir. Diff z p-value
+                  Debriefing : Flipped classroom 0    0  0.36      .   0.36    . .       .
+             Debriefing : High-fidelity manikins 0    0  0.18      .   0.18    . .       .
+               Debriefing : Interactive learning 0    0  0.21      .   0.21    . .       .
+              Debriefing : Low-fidelity manikins 0    0 -0.54      .  -0.54    . .       .
+                    Debriefing : No intervention 0    0  1.93      .   1.93    . .       .
+                    Debriefing : Online learning 0    0 -0.59      .  -0.59    . .       .
+             Debriefing : Other training formats 0    0  1.11      .   1.11    . .       .
+                      Debriefing : Self-learning 0    0  1.23      .   1.23    . .       .
+               Debriefing : Traditional training 1 1.00  1.23   1.23      .    . .       .
+                    Debriefing : Virtual reality 0    0  0.45      .   0.45    . .       .
+      Flipped classroom : High-fidelity manikins 0    0 -0.18      .  -0.18    . .       .
+        Flipped classroom : Interactive learning 0    0 -0.16      .  -0.16    . .       .
+       Flipped classroom : Low-fidelity manikins 0    0 -0.90      .  -0.90    . .       .
+             Flipped classroom : No intervention 0    0  1.57      .   1.57    . .       .
+             Flipped classroom : Online learning 0    0 -0.96      .  -0.96    . .       .
+      Flipped classroom : Other training formats 0    0  0.75      .   0.75    . .       .
+               Flipped classroom : Self-learning 0    0  0.87      .   0.87    . .       .
+        Flipped classroom : Traditional training 1 1.00  0.87   0.87      .    . .       .
+             Flipped classroom : Virtual reality 0    0  0.08      .   0.08    . .       .
+   High-fidelity manikins : Interactive learning 0    0  0.02      .   0.02    . .       .
+  High-fidelity manikins : Low-fidelity manikins 1 1.00 -0.73  -0.73      .    . .       .
+        High-fidelity manikins : No intervention 1 1.00  1.75   1.75      .    . .       .
+        High-fidelity manikins : Online learning 0    0 -0.78      .  -0.78    . .       .
+ High-fidelity manikins : Other training formats 0    0  0.93      .   0.93    . .       .
+          High-fidelity manikins : Self-learning 0    0  1.04      .   1.04    . .       .
+   High-fidelity manikins : Traditional training 3 1.00  1.05   1.05      .    . .       .
+        High-fidelity manikins : Virtual reality 0    0  0.26      .   0.26    . .       .
+    Interactive learning : Low-fidelity manikins 0    0 -0.75      .  -0.75    . .       .
+          Interactive learning : No intervention 0    0  1.73      .   1.73    . .       .
+          Interactive learning : Online learning 0    0 -0.80      .  -0.80    . .       .
+   Interactive learning : Other training formats 0    0  0.91      .   0.91    . .       .
+            Interactive learning : Self-learning 0    0  1.02      .   1.02    . .       .
+     Interactive learning : Traditional training 2 1.00  1.03   1.03      .    . .       .
+          Interactive learning : Virtual reality 0    0  0.24      .   0.24    . .       .
+         Low-fidelity manikins : No intervention 0    0  2.48      .   2.48    . .       .
+         Low-fidelity manikins : Online learning 0    0 -0.05      .  -0.05    . .       .
+  Low-fidelity manikins : Other training formats 0    0  1.66      .   1.66    . .       .
+           Low-fidelity manikins : Self-learning 0    0  1.77      .   1.77    . .       .
+    Low-fidelity manikins : Traditional training 0    0  1.78      .   1.78    . .       .
+         Low-fidelity manikins : Virtual reality 0    0  0.99      .   0.99    . .       .
+               No intervention : Online learning 0    0 -2.53      .  -2.53    . .       .
+        No intervention : Other training formats 0    0 -0.82      .  -0.82    . .       .
+                 No intervention : Self-learning 0    0 -0.71      .  -0.71    . .       .
+          No intervention : Traditional training 0    0 -0.70      .  -0.70    . .       .
+               No intervention : Virtual reality 0    0 -1.49      .  -1.49    . .       .
+        Online learning : Other training formats 0    0  1.71      .   1.71    . .       .
+                 Online learning : Self-learning 0    0  1.82      .   1.82    . .       .
+          Online learning : Traditional training 1 1.00  1.83   1.83      .    . .       .
+               Online learning : Virtual reality 0    0  1.04      .   1.04    . .       .
+          Other training formats : Self-learning 0    0  0.11      .   0.11    . .       .
+   Other training formats : Traditional training 2 1.00  0.12   0.12      .    . .       .
+        Other training formats : Virtual reality 0    0 -0.67      .  -0.67    . .       .
+            Self-learning : Traditional training 1 1.00  0.01   0.01      .    . .       .
+                 Self-learning : Virtual reality 0    0 -0.78      .  -0.78    . .       .
+          Virtual reality : Traditional training 1 1.00  0.79   0.79      .    . .       .
+
+Random effects model: 
+
+                                      comparison k prop   nma direct indir. Diff z p-value
+                  Debriefing : Flipped classroom 0    0  0.36      .   0.36    . .       .
+             Debriefing : High-fidelity manikins 0    0 -0.03      .  -0.03    . .       .
+               Debriefing : Interactive learning 0    0 -0.54      .  -0.54    . .       .
+              Debriefing : Low-fidelity manikins 0    0 -0.76      .  -0.76    . .       .
+                    Debriefing : No intervention 0    0  1.72      .   1.72    . .       .
+                    Debriefing : Online learning 0    0 -0.59      .  -0.59    . .       .
+             Debriefing : Other training formats 0    0  1.10      .   1.10    . .       .
+                      Debriefing : Self-learning 0    0  1.23      .   1.23    . .       .
+               Debriefing : Traditional training 1 1.00  1.23   1.23      .    . .       .
+                    Debriefing : Virtual reality 0    0  0.45      .   0.45    . .       .
+      Flipped classroom : High-fidelity manikins 0    0 -0.39      .  -0.39    . .       .
+        Flipped classroom : Interactive learning 0    0 -0.91      .  -0.91    . .       .
+       Flipped classroom : Low-fidelity manikins 0    0 -1.12      .  -1.12    . .       .
+             Flipped classroom : No intervention 0    0  1.36      .   1.36    . .       .
+             Flipped classroom : Online learning 0    0 -0.96      .  -0.96    . .       .
+      Flipped classroom : Other training formats 0    0  0.74      .   0.74    . .       .
+               Flipped classroom : Self-learning 0    0  0.87      .   0.87    . .       .
+        Flipped classroom : Traditional training 1 1.00  0.87   0.87      .    . .       .
+             Flipped classroom : Virtual reality 0    0  0.08      .   0.08    . .       .
+   High-fidelity manikins : Interactive learning 0    0 -0.51      .  -0.51    . .       .
+  High-fidelity manikins : Low-fidelity manikins 1 1.00 -0.73  -0.73      .    . .       .
+        High-fidelity manikins : No intervention 1 1.00  1.75   1.75      .    . .       .
+        High-fidelity manikins : Online learning 0    0 -0.56      .  -0.56    . .       .
+ High-fidelity manikins : Other training formats 0    0  1.13      .   1.13    . .       .
+          High-fidelity manikins : Self-learning 0    0  1.26      .   1.26    . .       .
+   High-fidelity manikins : Traditional training 3 1.00  1.26   1.26      .    . .       .
+        High-fidelity manikins : Virtual reality 0    0  0.48      .   0.48    . .       .
+    Interactive learning : Low-fidelity manikins 0    0 -0.21      .  -0.21    . .       .
+          Interactive learning : No intervention 0    0  2.26      .   2.26    . .       .
+          Interactive learning : Online learning 0    0 -0.05      .  -0.05    . .       .
+   Interactive learning : Other training formats 0    0  1.65      .   1.65    . .       .
+            Interactive learning : Self-learning 0    0  1.77      .   1.77    . .       .
+     Interactive learning : Traditional training 2 1.00  1.78   1.78      .    . .       .
+          Interactive learning : Virtual reality 0    0  0.99      .   0.99    . .       .
+         Low-fidelity manikins : No intervention 0    0  2.48      .   2.48    . .       .
+         Low-fidelity manikins : Online learning 0    0  0.16      .   0.16    . .       .
+  Low-fidelity manikins : Other training formats 0    0  1.86      .   1.86    . .       .
+           Low-fidelity manikins : Self-learning 0    0  1.98      .   1.98    . .       .
+    Low-fidelity manikins : Traditional training 0    0  1.99      .   1.99    . .       .
+         Low-fidelity manikins : Virtual reality 0    0  1.20      .   1.20    . .       .
+               No intervention : Online learning 0    0 -2.31      .  -2.31    . .       .
+        No intervention : Other training formats 0    0 -0.62      .  -0.62    . .       .
+                 No intervention : Self-learning 0    0 -0.49      .  -0.49    . .       .
+          No intervention : Traditional training 0    0 -0.49      .  -0.49    . .       .
+               No intervention : Virtual reality 0    0 -1.27      .  -1.27    . .       .
+        Online learning : Other training formats 0    0  1.69      .   1.69    . .       .
+                 Online learning : Self-learning 0    0  1.82      .   1.82    . .       .
+          Online learning : Traditional training 1 1.00  1.83   1.83      .    . .       .
+               Online learning : Virtual reality 0    0  1.04      .   1.04    . .       .
+          Other training formats : Self-learning 0    0  0.13      .   0.13    . .       .
+   Other training formats : Traditional training 2 1.00  0.13   0.13      .    . .       .
+        Other training formats : Virtual reality 0    0 -0.66      .  -0.66    . .       .
+            Self-learning : Traditional training 1 1.00  0.01   0.01      .    . .       .
+                 Self-learning : Virtual reality 0    0 -0.78      .  -0.78    . .       .
+          Virtual reality : Traditional training 1 1.00  0.79   0.79      .    . .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

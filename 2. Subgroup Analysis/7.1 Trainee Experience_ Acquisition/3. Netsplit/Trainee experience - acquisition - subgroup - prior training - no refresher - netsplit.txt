@@ -1,0 +1,230 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                         comparison k prop   nma direct indir.  Diff     z p-value
+                   Debriefing : Deliberate practice 1 1.00 -0.24  -0.24      .     .     .       .
+                     Debriefing : Flipped classroom 0    0  0.37      .   0.37     .     .       .
+                Debriefing : High-fidelity manikins 0    0 -0.85      .  -0.85     .     .       .
+                  Debriefing : Interactive learning 0    0  0.63      .   0.63     .     .       .
+                          Debriefing : Lecture only 0    0 -0.79      .  -0.79     .     .       .
+                            Debriefing : Life model 0    0 -0.85      .  -0.85     .     .       .
+                 Debriefing : Low-fidelity manikins 0    0  0.33      .   0.33     .     .       .
+                       Debriefing : Online learning 0    0  0.46      .   0.46     .     .       .
+                Debriefing : Other training formats 0    0  1.31      .   1.31     .     .       .
+             Debriefing : Simulation-based training 0    0  0.43      .   0.43     .     .       .
+                     Debriefing : Teamwork training 0    0 -0.25      .  -0.25     .     .       .
+                  Debriefing : Traditional training 1 1.00  0.99   0.99      .     .     .       .
+                                 Debriefing : Video 0    0  0.27      .   0.27     .     .       .
+                       Debriefing : Virtual reality 0    0  0.79      .   0.79     .     .       .
+            Deliberate practice : Flipped classroom 0    0  0.60      .   0.60     .     .       .
+       Deliberate practice : High-fidelity manikins 0    0 -0.61      .  -0.61     .     .       .
+         Deliberate practice : Interactive learning 0    0  0.87      .   0.87     .     .       .
+                 Deliberate practice : Lecture only 0    0 -0.56      .  -0.56     .     .       .
+                   Deliberate practice : Life model 0    0 -0.61      .  -0.61     .     .       .
+        Deliberate practice : Low-fidelity manikins 0    0  0.57      .   0.57     .     .       .
+              Deliberate practice : Online learning 0    0  0.70      .   0.70     .     .       .
+       Deliberate practice : Other training formats 0    0  1.55      .   1.55     .     .       .
+    Deliberate practice : Simulation-based training 0    0  0.67      .   0.67     .     .       .
+            Deliberate practice : Teamwork training 0    0 -0.01      .  -0.01     .     .       .
+         Deliberate practice : Traditional training 0    0  1.23      .   1.23     .     .       .
+                        Deliberate practice : Video 0    0  0.51      .   0.51     .     .       .
+              Deliberate practice : Virtual reality 0    0  1.02      .   1.02     .     .       .
+         Flipped classroom : High-fidelity manikins 0    0 -1.21      .  -1.21     .     .       .
+           Flipped classroom : Interactive learning 0    0  0.26      .   0.26     .     .       .
+                   Flipped classroom : Lecture only 0    0 -1.16      .  -1.16     .     .       .
+                     Flipped classroom : Life model 0    0 -1.21      .  -1.21     .     .       .
+          Flipped classroom : Low-fidelity manikins 0    0 -0.03      .  -0.03     .     .       .
+                Flipped classroom : Online learning 0    0  0.09      .   0.09     .     .       .
+         Flipped classroom : Other training formats 0    0  0.95      .   0.95     .     .       .
+      Flipped classroom : Simulation-based training 0    0  0.07      .   0.07     .     .       .
+              Flipped classroom : Teamwork training 0    0 -0.62      .  -0.62     .     .       .
+           Flipped classroom : Traditional training 3 1.00  0.62   0.62      .     .     .       .
+                          Flipped classroom : Video 0    0 -0.10      .  -0.10     .     .       .
+                Flipped classroom : Virtual reality 0    0  0.42      .   0.42     .     .       .
+      High-fidelity manikins : Interactive learning 0    0  1.47      .   1.47     .     .       .
+              High-fidelity manikins : Lecture only 1 1.00  0.05   0.05      .     .     .       .
+                High-fidelity manikins : Life model 1 1.00  0.00   0.00      .     .     .       .
+     High-fidelity manikins : Low-fidelity manikins 1 1.00  1.18   1.18      .     .     .       .
+           High-fidelity manikins : Online learning 0    0  1.31      .   1.31     .     .       .
+    High-fidelity manikins : Other training formats 0    0  2.16      .   2.16     .     .       .
+ High-fidelity manikins : Simulation-based training 0    0  1.28      .   1.28     .     .       .
+         High-fidelity manikins : Teamwork training 0    0  0.60      .   0.60     .     .       .
+      High-fidelity manikins : Traditional training 4 1.00  1.84   1.84      .     .     .       .
+                     High-fidelity manikins : Video 0    0  1.11      .   1.11     .     .       .
+           High-fidelity manikins : Virtual reality 0    0  1.63      .   1.63     .     .       .
+                Interactive learning : Lecture only 0    0 -1.42      .  -1.42     .     .       .
+                  Interactive learning : Life model 0    0 -1.47      .  -1.47     .     .       .
+       Interactive learning : Low-fidelity manikins 0    0 -0.30      .  -0.30     .     .       .
+             Interactive learning : Online learning 0    0 -0.17      .  -0.17     .     .       .
+      Interactive learning : Other training formats 0    0  0.68      .   0.68     .     .       .
+   Interactive learning : Simulation-based training 0    0 -0.19      .  -0.19     .     .       .
+           Interactive learning : Teamwork training 0    0 -0.88      .  -0.88     .     .       .
+        Interactive learning : Traditional training 3 1.00  0.36   0.36      .     .     .       .
+                       Interactive learning : Video 0    0 -0.36      .  -0.36     .     .       .
+             Interactive learning : Virtual reality 0    0  0.16      .   0.16     .     .       .
+                          Lecture only : Life model 1 1.00 -0.05  -0.05      .     .     .       .
+               Lecture only : Low-fidelity manikins 0    0  1.13      .   1.13     .     .       .
+                     Lecture only : Online learning 0    0  1.25      .   1.25     .     .       .
+              Lecture only : Other training formats 0    0  2.11      .   2.11     .     .       .
+           Lecture only : Simulation-based training 0    0  1.23      .   1.23     .     .       .
+                   Lecture only : Teamwork training 0    0  0.54      .   0.54     .     .       .
+                Lecture only : Traditional training 0    0  1.78      .   1.78     .     .       .
+                               Lecture only : Video 0    0  1.06      .   1.06     .     .       .
+                     Lecture only : Virtual reality 0    0  1.58      .   1.58     .     .       .
+                 Life model : Low-fidelity manikins 0    0  1.18      .   1.18     .     .       .
+                       Life model : Online learning 0    0  1.31      .   1.31     .     .       .
+                Life model : Other training formats 0    0  2.16      .   2.16     .     .       .
+             Life model : Simulation-based training 0    0  1.28      .   1.28     .     .       .
+                     Life model : Teamwork training 0    0  0.60      .   0.60     .     .       .
+                  Life model : Traditional training 0    0  1.84      .   1.84     .     .       .
+                                 Life model : Video 0    0  1.11      .   1.11     .     .       .
+                       Life model : Virtual reality 0    0  1.63      .   1.63     .     .       .
+            Low-fidelity manikins : Online learning 0    0  0.13      .   0.13     .     .       .
+     Low-fidelity manikins : Other training formats 0    0  0.98      .   0.98     .     .       .
+  Low-fidelity manikins : Simulation-based training 0    0  0.10      .   0.10     .     .       .
+          Low-fidelity manikins : Teamwork training 0    0 -0.58      .  -0.58     .     .       .
+       Low-fidelity manikins : Traditional training 0    0  0.66      .   0.66     .     .       .
+                      Low-fidelity manikins : Video 0    0 -0.06      .  -0.06     .     .       .
+            Low-fidelity manikins : Virtual reality 0    0  0.45      .   0.45     .     .       .
+           Online learning : Other training formats 0    0  0.85      .   0.85     .     .       .
+        Online learning : Simulation-based training 0    0 -0.03      .  -0.03     .     .       .
+                Online learning : Teamwork training 0    0 -0.71      .  -0.71     .     .       .
+             Online learning : Traditional training 3 1.00  0.53   0.53      .     .     .       .
+                            Online learning : Video 0    0 -0.19      .  -0.19     .     .       .
+                  Online learning : Virtual reality 0    0  0.33      .   0.33     .     .       .
+ Other training formats : Simulation-based training 0    0 -0.88      .  -0.88     .     .       .
+         Other training formats : Teamwork training 0    0 -1.56      .  -1.56     .     .       .
+      Other training formats : Traditional training 2 1.00 -0.32  -0.32      .     .     .       .
+                     Other training formats : Video 0    0 -1.05      .  -1.05     .     .       .
+           Other training formats : Virtual reality 0    0 -0.53      .  -0.53     .     .       .
+      Simulation-based training : Teamwork training 0    0 -0.68      .  -0.68     .     .       .
+   Simulation-based training : Traditional training 6 0.94  0.56   0.62  -0.47  1.09  3.88  0.0001
+                  Simulation-based training : Video 0    0 -0.17      .  -0.17     .     .       .
+        Simulation-based training : Virtual reality 1 0.78  0.35   0.11   1.20 -1.09 -3.88  0.0001
+           Teamwork training : Traditional training 1 1.00  1.24   1.24      .     .     .       .
+                          Teamwork training : Video 0    0  0.52      .   0.52     .     .       .
+                Teamwork training : Virtual reality 0    0  1.04      .   1.04     .     .       .
+                       Video : Traditional training 1 1.00  0.72   0.72      .     .     .       .
+             Virtual reality : Traditional training 1 0.28  0.20  -0.58   0.51 -1.09 -3.88  0.0001
+                            Video : Virtual reality 0    0  0.52      .   0.52     .     .       .
+
+Random effects model: 
+
+                                         comparison k prop   nma direct indir.  Diff     z p-value
+                   Debriefing : Deliberate practice 1 1.00 -0.24  -0.24      .     .     .       .
+                     Debriefing : Flipped classroom 0    0  0.39      .   0.39     .     .       .
+                Debriefing : High-fidelity manikins 0    0 -0.90      .  -0.90     .     .       .
+                  Debriefing : Interactive learning 0    0  0.54      .   0.54     .     .       .
+                          Debriefing : Lecture only 0    0 -0.85      .  -0.85     .     .       .
+                            Debriefing : Life model 0    0 -0.90      .  -0.90     .     .       .
+                 Debriefing : Low-fidelity manikins 0    0  0.27      .   0.27     .     .       .
+                       Debriefing : Online learning 0    0  0.06      .   0.06     .     .       .
+                Debriefing : Other training formats 0    0  0.91      .   0.91     .     .       .
+             Debriefing : Simulation-based training 0    0  0.32      .   0.32     .     .       .
+                     Debriefing : Teamwork training 0    0 -0.25      .  -0.25     .     .       .
+                  Debriefing : Traditional training 1 1.00  0.99   0.99      .     .     .       .
+                                 Debriefing : Video 0    0  0.27      .   0.27     .     .       .
+                       Debriefing : Virtual reality 0    0  0.99      .   0.99     .     .       .
+            Deliberate practice : Flipped classroom 0    0  0.63      .   0.63     .     .       .
+       Deliberate practice : High-fidelity manikins 0    0 -0.67      .  -0.67     .     .       .
+         Deliberate practice : Interactive learning 0    0  0.77      .   0.77     .     .       .
+                 Deliberate practice : Lecture only 0    0 -0.61      .  -0.61     .     .       .
+                   Deliberate practice : Life model 0    0 -0.67      .  -0.67     .     .       .
+        Deliberate practice : Low-fidelity manikins 0    0  0.51      .   0.51     .     .       .
+              Deliberate practice : Online learning 0    0  0.30      .   0.30     .     .       .
+       Deliberate practice : Other training formats 0    0  1.15      .   1.15     .     .       .
+    Deliberate practice : Simulation-based training 0    0  0.56      .   0.56     .     .       .
+            Deliberate practice : Teamwork training 0    0 -0.01      .  -0.01     .     .       .
+         Deliberate practice : Traditional training 0    0  1.23      .   1.23     .     .       .
+                        Deliberate practice : Video 0    0  0.51      .   0.51     .     .       .
+              Deliberate practice : Virtual reality 0    0  1.22      .   1.22     .     .       .
+         Flipped classroom : High-fidelity manikins 0    0 -1.30      .  -1.30     .     .       .
+           Flipped classroom : Interactive learning 0    0  0.14      .   0.14     .     .       .
+                   Flipped classroom : Lecture only 0    0 -1.24      .  -1.24     .     .       .
+                     Flipped classroom : Life model 0    0 -1.30      .  -1.30     .     .       .
+          Flipped classroom : Low-fidelity manikins 0    0 -0.12      .  -0.12     .     .       .
+                Flipped classroom : Online learning 0    0 -0.33      .  -0.33     .     .       .
+         Flipped classroom : Other training formats 0    0  0.52      .   0.52     .     .       .
+      Flipped classroom : Simulation-based training 0    0 -0.07      .  -0.07     .     .       .
+              Flipped classroom : Teamwork training 0    0 -0.64      .  -0.64     .     .       .
+           Flipped classroom : Traditional training 3 1.00  0.60   0.60      .     .     .       .
+                          Flipped classroom : Video 0    0 -0.12      .  -0.12     .     .       .
+                Flipped classroom : Virtual reality 0    0  0.60      .   0.60     .     .       .
+      High-fidelity manikins : Interactive learning 0    0  1.44      .   1.44     .     .       .
+              High-fidelity manikins : Lecture only 1 1.00  0.05   0.05      .     .     .       .
+                High-fidelity manikins : Life model 1 1.00 -0.00   0.00      .     .     .       .
+     High-fidelity manikins : Low-fidelity manikins 1 1.00  1.18   1.18      .     .     .       .
+           High-fidelity manikins : Online learning 0    0  0.97      .   0.97     .     .       .
+    High-fidelity manikins : Other training formats 0    0  1.82      .   1.82     .     .       .
+ High-fidelity manikins : Simulation-based training 0    0  1.23      .   1.23     .     .       .
+         High-fidelity manikins : Teamwork training 0    0  0.66      .   0.66     .     .       .
+      High-fidelity manikins : Traditional training 4 1.00  1.89   1.89      .     .     .       .
+                     High-fidelity manikins : Video 0    0  1.17      .   1.17     .     .       .
+           High-fidelity manikins : Virtual reality 0    0  1.89      .   1.89     .     .       .
+                Interactive learning : Lecture only 0    0 -1.39      .  -1.39     .     .       .
+                  Interactive learning : Life model 0    0 -1.44      .  -1.44     .     .       .
+       Interactive learning : Low-fidelity manikins 0    0 -0.26      .  -0.26     .     .       .
+             Interactive learning : Online learning 0    0 -0.48      .  -0.48     .     .       .
+      Interactive learning : Other training formats 0    0  0.38      .   0.38     .     .       .
+   Interactive learning : Simulation-based training 0    0 -0.21      .  -0.21     .     .       .
+           Interactive learning : Teamwork training 0    0 -0.79      .  -0.79     .     .       .
+        Interactive learning : Traditional training 3 1.00  0.45   0.45      .     .     .       .
+                       Interactive learning : Video 0    0 -0.27      .  -0.27     .     .       .
+             Interactive learning : Virtual reality 0    0  0.45      .   0.45     .     .       .
+                          Lecture only : Life model 1 1.00 -0.05  -0.05      .     .     .       .
+               Lecture only : Low-fidelity manikins 0    0  1.13      .   1.13     .     .       .
+                     Lecture only : Online learning 0    0  0.91      .   0.91     .     .       .
+              Lecture only : Other training formats 0    0  1.76      .   1.76     .     .       .
+           Lecture only : Simulation-based training 0    0  1.18      .   1.18     .     .       .
+                   Lecture only : Teamwork training 0    0  0.60      .   0.60     .     .       .
+                Lecture only : Traditional training 0    0  1.84      .   1.84     .     .       .
+                               Lecture only : Video 0    0  1.12      .   1.12     .     .       .
+                     Lecture only : Virtual reality 0    0  1.84      .   1.84     .     .       .
+                 Life model : Low-fidelity manikins 0    0  1.18      .   1.18     .     .       .
+                       Life model : Online learning 0    0  0.97      .   0.97     .     .       .
+                Life model : Other training formats 0    0  1.82      .   1.82     .     .       .
+             Life model : Simulation-based training 0    0  1.23      .   1.23     .     .       .
+                     Life model : Teamwork training 0    0  0.66      .   0.66     .     .       .
+                  Life model : Traditional training 0    0  1.89      .   1.89     .     .       .
+                                 Life model : Video 0    0  1.17      .   1.17     .     .       .
+                       Life model : Virtual reality 0    0  1.89      .   1.89     .     .       .
+            Low-fidelity manikins : Online learning 0    0 -0.21      .  -0.21     .     .       .
+     Low-fidelity manikins : Other training formats 0    0  0.64      .   0.64     .     .       .
+  Low-fidelity manikins : Simulation-based training 0    0  0.05      .   0.05     .     .       .
+          Low-fidelity manikins : Teamwork training 0    0 -0.52      .  -0.52     .     .       .
+       Low-fidelity manikins : Traditional training 0    0  0.72      .   0.72     .     .       .
+                      Low-fidelity manikins : Video 0    0 -0.01      .  -0.01     .     .       .
+            Low-fidelity manikins : Virtual reality 0    0  0.71      .   0.71     .     .       .
+           Online learning : Other training formats 0    0  0.85      .   0.85     .     .       .
+        Online learning : Simulation-based training 0    0  0.26      .   0.26     .     .       .
+                Online learning : Teamwork training 0    0 -0.31      .  -0.31     .     .       .
+             Online learning : Traditional training 3 1.00  0.93   0.93      .     .     .       .
+                            Online learning : Video 0    0  0.21      .   0.21     .     .       .
+                  Online learning : Virtual reality 0    0  0.93      .   0.93     .     .       .
+ Other training formats : Simulation-based training 0    0 -0.59      .  -0.59     .     .       .
+         Other training formats : Teamwork training 0    0 -1.16      .  -1.16     .     .       .
+      Other training formats : Traditional training 2 1.00  0.08   0.08      .     .     .       .
+                     Other training formats : Video 0    0 -0.64      .  -0.64     .     .       .
+           Other training formats : Virtual reality 0    0  0.07      .   0.07     .     .       .
+      Simulation-based training : Teamwork training 0    0 -0.57      .  -0.57     .     .       .
+   Simulation-based training : Traditional training 6 0.92  0.67   0.77  -0.47  1.24  1.03  0.3038
+                  Simulation-based training : Video 0    0 -0.06      .  -0.06     .     .       .
+        Simulation-based training : Virtual reality 1 0.56  0.66   0.11   1.35 -1.24 -1.03  0.3038
+           Teamwork training : Traditional training 1 1.00  1.24   1.24      .     .     .       .
+                          Teamwork training : Video 0    0  0.52      .   0.52     .     .       .
+                Teamwork training : Virtual reality 0    0  1.24      .   1.24     .     .       .
+                       Video : Traditional training 1 1.00  0.72   0.72      .     .     .       .
+             Virtual reality : Traditional training 1 0.53  0.00  -0.58   0.66 -1.24 -1.03  0.3038
+                            Video : Virtual reality 0    0  0.72      .   0.72     .     .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

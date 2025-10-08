@@ -1,0 +1,8 @@
+                          P-score (common) P-score (random)
+Simulation-based training           0.9875           0.9191
+Peer-assisted learning              0.7928           0.6449
+Booster training                    0.5730           0.4778
+Self-learning                       0.4412           0.4366
+Virtual reality                     0.3456           0.3730
+Precourse preparation               0.2170           0.3464
+Traditional training                0.1429           0.3022

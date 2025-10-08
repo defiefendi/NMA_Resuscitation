@@ -1,0 +1,32 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                            comparison k prop   nma direct indir. Diff z p-value
+ Computer-based simulation : Simulation-based training 1 1.00 -0.42  -0.42      .    . .       .
+      Computer-based simulation : Traditional training 1 1.00  0.00   0.00      .    . .       .
+                     Computer-based simulation : Video 0    0  0.06      .   0.06    . .       .
+      Simulation-based training : Traditional training 1 1.00  0.42   0.42      .    . .       .
+                     Simulation-based training : Video 0    0  0.48      .   0.48    . .       .
+                          Video : Traditional training 1 1.00 -0.06  -0.06      .    . .       .
+
+Random effects model: 
+
+                                            comparison k prop   nma direct indir. Diff z p-value
+ Computer-based simulation : Simulation-based training 1 1.00 -0.42  -0.42      .    . .       .
+      Computer-based simulation : Traditional training 1 1.00  0.00   0.00      .    . .       .
+                     Computer-based simulation : Video 0    0  0.06      .   0.06    . .       .
+      Simulation-based training : Traditional training 1 1.00  0.42   0.42      .    . .       .
+                     Simulation-based training : Video 0    0  0.48      .   0.48    . .       .
+                          Video : Traditional training 1 1.00 -0.06  -0.06      .    . .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

@@ -1,0 +1,176 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                     comparison k prop   nma direct indir. RoR z p-value
+         Booster training : Deliberate practice 0    0  0.17      .   0.17   . .       .
+             Booster training : Feedback device 0    0  0.19      .   0.19   . .       .
+           Booster training : Flipped classroom 0    0  1.99      .   1.99   . .       .
+             Booster training : Hybrid learning 0    0  1.26      .   1.26   . .       .
+     Booster training : Instructor-led teaching 0    0  4.55      .   4.55   . .       .
+        Booster training : Interactive learning 0    0  0.87      .   0.87   . .       .
+             Booster training : No intervention 3 1.00  1.78   1.78      .   . .       .
+             Booster training : Online learning 0    0  1.17      .   1.17   . .       .
+               Booster training : Self-learning 0    0  0.78      .   0.78   . .       .
+             Booster training : Spaced learning 0    0  0.14      .   0.14   . .       .
+        Booster training : Traditional training 3 1.00  1.41   1.41      .   . .       .
+             Booster training : Virtual reality 0    0  1.64      .   1.64   . .       .
+          Deliberate practice : Feedback device 0    0  1.17      .   1.17   . .       .
+        Deliberate practice : Flipped classroom 0    0 12.02      .  12.02   . .       .
+          Deliberate practice : Hybrid learning 0    0  7.62      .   7.62   . .       .
+  Deliberate practice : Instructor-led teaching 0    0 27.48      .  27.48   . .       .
+     Deliberate practice : Interactive learning 0    0  5.23      .   5.23   . .       .
+          Deliberate practice : No intervention 1 1.00 10.78  10.78      .   . .       .
+          Deliberate practice : Online learning 0    0  7.09      .   7.09   . .       .
+            Deliberate practice : Self-learning 0    0  4.74      .   4.74   . .       .
+          Deliberate practice : Spaced learning 2 1.00  0.87   0.87      .   . .       .
+     Deliberate practice : Traditional training 0    0  8.53      .   8.53   . .       .
+          Deliberate practice : Virtual reality 0    0  9.93      .   9.93   . .       .
+            Feedback device : Flipped classroom 0    0 10.27      .  10.27   . .       .
+              Feedback device : Hybrid learning 0    0  6.51      .   6.51   . .       .
+      Feedback device : Instructor-led teaching 0    0 23.49      .  23.49   . .       .
+         Feedback device : Interactive learning 0    0  4.47      .   4.47   . .       .
+              Feedback device : No intervention 0    0  9.22      .   9.22   . .       .
+              Feedback device : Online learning 0    0  6.06      .   6.06   . .       .
+                Feedback device : Self-learning 0    0  4.05      .   4.05   . .       .
+              Feedback device : Spaced learning 0    0  0.74      .   0.74   . .       .
+         Feedback device : Traditional training 2 1.00  7.29   7.29      .   . .       .
+              Feedback device : Virtual reality 0    0  8.49      .   8.49   . .       .
+            Flipped classroom : Hybrid learning 0    0  0.63      .   0.63   . .       .
+    Flipped classroom : Instructor-led teaching 0    0  2.29      .   2.29   . .       .
+       Flipped classroom : Interactive learning 0    0  0.44      .   0.44   . .       .
+            Flipped classroom : No intervention 0    0  0.90      .   0.90   . .       .
+            Flipped classroom : Online learning 0    0  0.59      .   0.59   . .       .
+              Flipped classroom : Self-learning 0    0  0.39      .   0.39   . .       .
+            Flipped classroom : Spaced learning 0    0  0.07      .   0.07   . .       .
+       Flipped classroom : Traditional training 1 1.00  0.71   0.71      .   . .       .
+            Flipped classroom : Virtual reality 0    0  0.83      .   0.83   . .       .
+      Hybrid learning : Instructor-led teaching 0    0  3.61      .   3.61   . .       .
+         Hybrid learning : Interactive learning 0    0  0.69      .   0.69   . .       .
+              Hybrid learning : No intervention 0    0  1.41      .   1.41   . .       .
+              Hybrid learning : Online learning 0    0  0.93      .   0.93   . .       .
+                Hybrid learning : Self-learning 0    0  0.62      .   0.62   . .       .
+              Hybrid learning : Spaced learning 0    0  0.11      .   0.11   . .       .
+         Hybrid learning : Traditional training 3 1.00  1.12   1.12      .   . .       .
+              Hybrid learning : Virtual reality 0    0  1.30      .   1.30   . .       .
+ Instructor-led teaching : Interactive learning 0    0  0.19      .   0.19   . .       .
+      Instructor-led teaching : No intervention 0    0  0.39      .   0.39   . .       .
+      Instructor-led teaching : Online learning 0    0  0.26      .   0.26   . .       .
+        Instructor-led teaching : Self-learning 1 1.00  0.17   0.17      .   . .       .
+      Instructor-led teaching : Spaced learning 0    0  0.03      .   0.03   . .       .
+ Instructor-led teaching : Traditional training 0    0  0.31      .   0.31   . .       .
+      Instructor-led teaching : Virtual reality 0    0  0.36      .   0.36   . .       .
+         Interactive learning : No intervention 0    0  2.06      .   2.06   . .       .
+         Interactive learning : Online learning 0    0  1.36      .   1.36   . .       .
+           Interactive learning : Self-learning 0    0  0.91      .   0.91   . .       .
+         Interactive learning : Spaced learning 0    0  0.17      .   0.17   . .       .
+    Interactive learning : Traditional training 2 1.00  1.63   1.63      .   . .       .
+         Interactive learning : Virtual reality 0    0  1.90      .   1.90   . .       .
+              No intervention : Online learning 0    0  0.66      .   0.66   . .       .
+                No intervention : Self-learning 0    0  0.44      .   0.44   . .       .
+              No intervention : Spaced learning 0    0  0.08      .   0.08   . .       .
+         No intervention : Traditional training 0    0  0.79      .   0.79   . .       .
+              No intervention : Virtual reality 0    0  0.92      .   0.92   . .       .
+                Online learning : Self-learning 0    0  0.67      .   0.67   . .       .
+              Online learning : Spaced learning 0    0  0.12      .   0.12   . .       .
+         Online learning : Traditional training 0    0  1.20      .   1.20   . .       .
+              Online learning : Virtual reality 1 1.00  1.40   1.40      .   . .       .
+                Self-learning : Spaced learning 0    0  0.18      .   0.18   . .       .
+           Self-learning : Traditional training 1 1.00  1.80   1.80      .   . .       .
+                Self-learning : Virtual reality 0    0  2.10      .   2.10   . .       .
+         Spaced learning : Traditional training 0    0  9.82      .   9.82   . .       .
+              Spaced learning : Virtual reality 0    0 11.44      .  11.44   . .       .
+         Virtual reality : Traditional training 1 1.00  0.86   0.86      .   . .       .
+
+Random effects model: 
+
+                                     comparison k prop   nma direct indir. RoR z p-value
+         Booster training : Deliberate practice 0    0  0.17      .   0.17   . .       .
+             Booster training : Feedback device 0    0  0.20      .   0.20   . .       .
+           Booster training : Flipped classroom 0    0  2.00      .   2.00   . .       .
+             Booster training : Hybrid learning 0    0  1.25      .   1.25   . .       .
+     Booster training : Instructor-led teaching 0    0  4.56      .   4.56   . .       .
+        Booster training : Interactive learning 0    0  0.86      .   0.86   . .       .
+             Booster training : No intervention 3 1.00  1.79   1.79      .   . .       .
+             Booster training : Online learning 0    0  1.18      .   1.18   . .       .
+               Booster training : Self-learning 0    0  0.79      .   0.79   . .       .
+             Booster training : Spaced learning 0    0  0.14      .   0.14   . .       .
+        Booster training : Traditional training 3 1.00  1.42   1.42      .   . .       .
+             Booster training : Virtual reality 0    0  1.65      .   1.65   . .       .
+          Deliberate practice : Feedback device 0    0  1.20      .   1.20   . .       .
+        Deliberate practice : Flipped classroom 0    0 12.05      .  12.05   . .       .
+          Deliberate practice : Hybrid learning 0    0  7.56      .   7.56   . .       .
+  Deliberate practice : Instructor-led teaching 0    0 27.55      .  27.55   . .       .
+     Deliberate practice : Interactive learning 0    0  5.22      .   5.22   . .       .
+          Deliberate practice : No intervention 1 1.00 10.78  10.78      .   . .       .
+          Deliberate practice : Online learning 0    0  7.11      .   7.11   . .       .
+            Deliberate practice : Self-learning 0    0  4.75      .   4.75   . .       .
+          Deliberate practice : Spaced learning 2 1.00  0.87   0.87      .   . .       .
+     Deliberate practice : Traditional training 0    0  8.55      .   8.55   . .       .
+          Deliberate practice : Virtual reality 0    0  9.96      .   9.96   . .       .
+            Feedback device : Flipped classroom 0    0 10.06      .  10.06   . .       .
+              Feedback device : Hybrid learning 0    0  6.32      .   6.32   . .       .
+      Feedback device : Instructor-led teaching 0    0 23.01      .  23.01   . .       .
+         Feedback device : Interactive learning 0    0  4.36      .   4.36   . .       .
+              Feedback device : No intervention 0    0  9.01      .   9.01   . .       .
+              Feedback device : Online learning 0    0  5.94      .   5.94   . .       .
+                Feedback device : Self-learning 0    0  3.97      .   3.97   . .       .
+              Feedback device : Spaced learning 0    0  0.72      .   0.72   . .       .
+         Feedback device : Traditional training 2 1.00  7.14   7.14      .   . .       .
+              Feedback device : Virtual reality 0    0  8.32      .   8.32   . .       .
+            Flipped classroom : Hybrid learning 0    0  0.63      .   0.63   . .       .
+    Flipped classroom : Instructor-led teaching 0    0  2.29      .   2.29   . .       .
+       Flipped classroom : Interactive learning 0    0  0.43      .   0.43   . .       .
+            Flipped classroom : No intervention 0    0  0.89      .   0.89   . .       .
+            Flipped classroom : Online learning 0    0  0.59      .   0.59   . .       .
+              Flipped classroom : Self-learning 0    0  0.39      .   0.39   . .       .
+            Flipped classroom : Spaced learning 0    0  0.07      .   0.07   . .       .
+       Flipped classroom : Traditional training 1 1.00  0.71   0.71      .   . .       .
+            Flipped classroom : Virtual reality 0    0  0.83      .   0.83   . .       .
+      Hybrid learning : Instructor-led teaching 0    0  3.64      .   3.64   . .       .
+         Hybrid learning : Interactive learning 0    0  0.69      .   0.69   . .       .
+              Hybrid learning : No intervention 0    0  1.43      .   1.43   . .       .
+              Hybrid learning : Online learning 0    0  0.94      .   0.94   . .       .
+                Hybrid learning : Self-learning 0    0  0.63      .   0.63   . .       .
+              Hybrid learning : Spaced learning 0    0  0.11      .   0.11   . .       .
+         Hybrid learning : Traditional training 3 1.00  1.13   1.13      .   . .       .
+              Hybrid learning : Virtual reality 0    0  1.32      .   1.32   . .       .
+ Instructor-led teaching : Interactive learning 0    0  0.19      .   0.19   . .       .
+      Instructor-led teaching : No intervention 0    0  0.39      .   0.39   . .       .
+      Instructor-led teaching : Online learning 0    0  0.26      .   0.26   . .       .
+        Instructor-led teaching : Self-learning 1 1.00  0.17   0.17      .   . .       .
+      Instructor-led teaching : Spaced learning 0    0  0.03      .   0.03   . .       .
+ Instructor-led teaching : Traditional training 0    0  0.31      .   0.31   . .       .
+      Instructor-led teaching : Virtual reality 0    0  0.36      .   0.36   . .       .
+         Interactive learning : No intervention 0    0  2.07      .   2.07   . .       .
+         Interactive learning : Online learning 0    0  1.36      .   1.36   . .       .
+           Interactive learning : Self-learning 0    0  0.91      .   0.91   . .       .
+         Interactive learning : Spaced learning 0    0  0.17      .   0.17   . .       .
+    Interactive learning : Traditional training 2 1.00  1.64   1.64      .   . .       .
+         Interactive learning : Virtual reality 0    0  1.91      .   1.91   . .       .
+              No intervention : Online learning 0    0  0.66      .   0.66   . .       .
+                No intervention : Self-learning 0    0  0.44      .   0.44   . .       .
+              No intervention : Spaced learning 0    0  0.08      .   0.08   . .       .
+         No intervention : Traditional training 0    0  0.79      .   0.79   . .       .
+              No intervention : Virtual reality 0    0  0.92      .   0.92   . .       .
+                Online learning : Self-learning 0    0  0.67      .   0.67   . .       .
+              Online learning : Spaced learning 0    0  0.12      .   0.12   . .       .
+         Online learning : Traditional training 0    0  1.20      .   1.20   . .       .
+              Online learning : Virtual reality 1 1.00  1.40   1.40      .   . .       .
+                Self-learning : Spaced learning 0    0  0.18      .   0.18   . .       .
+           Self-learning : Traditional training 1 1.00  1.80   1.80      .   . .       .
+                Self-learning : Virtual reality 0    0  2.10      .   2.10   . .       .
+         Spaced learning : Traditional training 0    0  9.85      .   9.85   . .       .
+              Spaced learning : Virtual reality 0    0 11.48      .  11.48   . .       .
+         Virtual reality : Traditional training 1 1.00  0.86   0.86      .   . .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (OR) in network meta-analysis
+ direct     - Estimated treatment effect (OR) derived from direct evidence
+ indir.     - Estimated treatment effect (OR) derived from indirect evidence
+ RoR        - Ratio of Ratios (direct versus indirect)
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

@@ -1,0 +1,10 @@
+                          P-score (common) P-score (random)
+Virtual reality                     0.9700           0.9608
+Computer-based simulation           0.8969           0.8901
+High-fidelity manikins              0.6988           0.5901
+Simulation-based training           0.6333           0.5099
+Interactive learning                0.4551           0.4721
+Feedback device                     0.3225           0.3756
+Traditional training                0.2620           0.3037
+Low-fidelity manikins               0.2325           0.2825
+Flipped classroom                   0.0290           0.1152

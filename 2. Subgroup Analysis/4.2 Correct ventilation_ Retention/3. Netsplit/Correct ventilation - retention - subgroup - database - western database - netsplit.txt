@@ -1,0 +1,110 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                       comparison k prop  nma direct indir.  RoR     z p-value
+               Booster training : Feedback device 0    0 1.41      .   1.41    .     .       .
+       Booster training : Instructor-led teaching 1 0.52 4.24   3.50   5.21 0.67 -0.57  0.5681
+          Booster training : Interactive learning 0    0 1.70      .   1.70    .     .       .
+               Booster training : No intervention 9 1.00 1.59   1.59      .    .     .       .
+        Booster training : Other training formats 0    0 1.19      .   1.19    .     .       .
+                 Booster training : Self-learning 1 0.33 0.85   1.30   0.68 1.90  1.16  0.2458
+               Booster training : Spaced learning 0    0 1.03      .   1.03    .     .       .
+          Booster training : Traditional training 3 0.85 1.51   1.45   1.92 0.75 -0.53  0.5981
+                         Booster training : Video 0    0 0.90      .   0.90    .     .       .
+        Feedback device : Instructor-led teaching 0    0 3.00      .   3.00    .     .       .
+           Feedback device : Interactive learning 0    0 1.20      .   1.20    .     .       .
+                Feedback device : No intervention 0    0 1.12      .   1.12    .     .       .
+         Feedback device : Other training formats 0    0 0.84      .   0.84    .     .       .
+                  Feedback device : Self-learning 0    0 0.60      .   0.60    .     .       .
+                Feedback device : Spaced learning 0    0 0.73      .   0.73    .     .       .
+           Feedback device : Traditional training 2 1.00 1.07   1.07      .    .     .       .
+                          Feedback device : Video 0    0 0.63      .   0.63    .     .       .
+   Instructor-led teaching : Interactive learning 0    0 0.40      .   0.40    .     .       .
+        Instructor-led teaching : No intervention 0    0 0.37      .   0.37    .     .       .
+ Instructor-led teaching : Other training formats 0    0 0.28      .   0.28    .     .       .
+          Instructor-led teaching : Self-learning 2 0.94 0.20   0.21   0.09 2.26  0.66  0.5111
+        Instructor-led teaching : Spaced learning 0    0 0.24      .   0.24    .     .       .
+   Instructor-led teaching : Traditional training 0    0 0.36      .   0.36    .     .       .
+                  Instructor-led teaching : Video 0    0 0.21      .   0.21    .     .       .
+           Interactive learning : No intervention 0    0 0.93      .   0.93    .     .       .
+    Interactive learning : Other training formats 0    0 0.70      .   0.70    .     .       .
+             Interactive learning : Self-learning 0    0 0.50      .   0.50    .     .       .
+           Interactive learning : Spaced learning 0    0 0.60      .   0.60    .     .       .
+      Interactive learning : Traditional training 1 1.00 0.89   0.89      .    .     .       .
+                     Interactive learning : Video 0    0 0.53      .   0.53    .     .       .
+         No intervention : Other training formats 0    0 0.75      .   0.75    .     .       .
+                  No intervention : Self-learning 0    0 0.53      .   0.53    .     .       .
+                No intervention : Spaced learning 0    0 0.65      .   0.65    .     .       .
+           No intervention : Traditional training 0    0 0.95      .   0.95    .     .       .
+                          No intervention : Video 0    0 0.57      .   0.57    .     .       .
+           Other training formats : Self-learning 0    0 0.71      .   0.71    .     .       .
+         Other training formats : Spaced learning 0    0 0.86      .   0.86    .     .       .
+    Other training formats : Traditional training 1 1.00 1.27   1.27      .    .     .       .
+                   Other training formats : Video 0    0 0.76      .   0.76    .     .       .
+                  Self-learning : Spaced learning 0    0 1.21      .   1.21    .     .       .
+             Self-learning : Traditional training 2 0.77 1.78   1.91   1.44 1.33  0.53  0.5981
+                            Self-learning : Video 0    0 1.06      .   1.06    .     .       .
+           Spaced learning : Traditional training 1 1.00 1.47   1.47      .    .     .       .
+                          Spaced learning : Video 0    0 0.87      .   0.87    .     .       .
+                     Video : Traditional training 3 1.00 1.68   1.68      .    .     .       .
+
+Random effects model: 
+
+                                       comparison k prop  nma direct indir.  RoR     z p-value
+               Booster training : Feedback device 0    0 1.48      .   1.48    .     .       .
+       Booster training : Instructor-led teaching 1 0.61 3.32   3.50   3.06 1.15  0.12  0.9068
+          Booster training : Interactive learning 0    0 1.89      .   1.89    .     .       .
+               Booster training : No intervention 9 1.00 1.62   1.62      .    .     .       .
+        Booster training : Other training formats 0    0 1.32      .   1.32    .     .       .
+                 Booster training : Self-learning 1 0.40 0.66   1.30   0.42 3.12  1.24  0.2146
+               Booster training : Spaced learning 0    0 1.14      .   1.14    .     .       .
+          Booster training : Traditional training 3 0.83 1.68   1.46   3.27 0.45 -0.90  0.3707
+                         Booster training : Video 0    0 1.00      .   1.00    .     .       .
+        Feedback device : Instructor-led teaching 0    0 2.24      .   2.24    .     .       .
+           Feedback device : Interactive learning 0    0 1.28      .   1.28    .     .       .
+                Feedback device : No intervention 0    0 1.09      .   1.09    .     .       .
+         Feedback device : Other training formats 0    0 0.89      .   0.89    .     .       .
+                  Feedback device : Self-learning 0    0 0.44      .   0.44    .     .       .
+                Feedback device : Spaced learning 0    0 0.77      .   0.77    .     .       .
+           Feedback device : Traditional training 2 1.00 1.13   1.13      .    .     .       .
+                          Feedback device : Video 0    0 0.67      .   0.67    .     .       .
+   Instructor-led teaching : Interactive learning 0    0 0.57      .   0.57    .     .       .
+        Instructor-led teaching : No intervention 0    0 0.49      .   0.49    .     .       .
+ Instructor-led teaching : Other training formats 0    0 0.40      .   0.40    .     .       .
+          Instructor-led teaching : Self-learning 2 0.93 0.20   0.22   0.03 6.54  0.98  0.3268
+        Instructor-led teaching : Spaced learning 0    0 0.34      .   0.34    .     .       .
+   Instructor-led teaching : Traditional training 0    0 0.51      .   0.51    .     .       .
+                  Instructor-led teaching : Video 0    0 0.30      .   0.30    .     .       .
+           Interactive learning : No intervention 0    0 0.86      .   0.86    .     .       .
+    Interactive learning : Other training formats 0    0 0.70      .   0.70    .     .       .
+             Interactive learning : Self-learning 0    0 0.35      .   0.35    .     .       .
+           Interactive learning : Spaced learning 0    0 0.60      .   0.60    .     .       .
+      Interactive learning : Traditional training 1 1.00 0.89   0.89      .    .     .       .
+                     Interactive learning : Video 0    0 0.53      .   0.53    .     .       .
+         No intervention : Other training formats 0    0 0.82      .   0.82    .     .       .
+                  No intervention : Self-learning 0    0 0.41      .   0.41    .     .       .
+                No intervention : Spaced learning 0    0 0.70      .   0.70    .     .       .
+           No intervention : Traditional training 0    0 1.04      .   1.04    .     .       .
+                          No intervention : Video 0    0 0.62      .   0.62    .     .       .
+           Other training formats : Self-learning 0    0 0.50      .   0.50    .     .       .
+         Other training formats : Spaced learning 0    0 0.86      .   0.86    .     .       .
+    Other training formats : Traditional training 1 1.00 1.27   1.27      .    .     .       .
+                   Other training formats : Video 0    0 0.76      .   0.76    .     .       .
+                  Self-learning : Spaced learning 0    0 1.74      .   1.74    .     .       .
+             Self-learning : Traditional training 2 0.72 2.56   3.22   1.43 2.24  0.90  0.3707
+                            Self-learning : Video 0    0 1.52      .   1.52    .     .       .
+           Spaced learning : Traditional training 1 1.00 1.47   1.47      .    .     .       .
+                          Spaced learning : Video 0    0 0.87      .   0.87    .     .       .
+                     Video : Traditional training 3 1.00 1.68   1.68      .    .     .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (OR) in network meta-analysis
+ direct     - Estimated treatment effect (OR) derived from direct evidence
+ indir.     - Estimated treatment effect (OR) derived from indirect evidence
+ RoR        - Ratio of Ratios (direct versus indirect)
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

@@ -1,0 +1,22 @@
+                          P-score (common) P-score (random)
+Deliberate practice                 0.9703           0.9034
+Simulation-based training           0.8755           0.8705
+Debriefing                          0.9566           0.8580
+Spaced learning                     0.8424           0.7646
+Peer-assisted learning              0.8241           0.7434
+Booster training                    0.7323           0.6360
+Self-learning                       0.5845           0.5685
+Interactive learning                0.5434           0.5302
+Online learning                     0.5334           0.5290
+Precourse preparation               0.5100           0.5180
+Traditional training                0.4942           0.5167
+Other training formatss             0.4989           0.5138
+Virtual reality                     0.5271           0.4456
+Hybrid learning                     0.3012           0.4199
+High-fidelity manikins              0.3018           0.3793
+Feedback device                     0.3439           0.3492
+Instructor-led teaching             0.2824           0.3434
+Video                               0.2042           0.2904
+No intervention                     0.0551           0.1241
+Computer-based simulation           0.0255           0.0986
+Low-fidelity manikins               0.0933           0.0972

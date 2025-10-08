@@ -1,0 +1,6 @@
+                     P-score (common) P-score (random)
+Feedback device                0.8391           0.7802
+Spaced learning                0.8735           0.6476
+Hybrid learning                0.4400           0.4845
+Traditional training           0.2560           0.2963
+Virtual reality                0.0914           0.2914

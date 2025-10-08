@@ -1,0 +1,32 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                  comparison k prop   nma direct indir. RoR z p-value
+ Interactive learning : Traditional training 0    0 13.35      .  13.35   . .       .
+                Interactive learning : Video 1 1.00  7.94   7.94      .   . .       .
+      Interactive learning : Virtual reality 0    0 46.58      .  46.58   . .       .
+                Video : Traditional training 3 1.00  1.68   1.68      .   . .       .
+      Virtual reality : Traditional training 0    0  0.29      .   0.29   . .       .
+                     Video : Virtual reality 1 1.00  5.87   5.87      .   . .       .
+
+Random effects model: 
+
+                                  comparison k prop   nma direct indir. RoR z p-value
+ Interactive learning : Traditional training 0    0 13.35      .  13.35   . .       .
+                Interactive learning : Video 1 1.00  7.94   7.94      .   . .       .
+      Interactive learning : Virtual reality 0    0 46.58      .  46.58   . .       .
+                Video : Traditional training 3 1.00  1.68   1.68      .   . .       .
+      Virtual reality : Traditional training 0    0  0.29      .   0.29   . .       .
+                     Video : Virtual reality 1 1.00  5.87   5.87      .   . .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (OR) in network meta-analysis
+ direct     - Estimated treatment effect (OR) derived from direct evidence
+ indir.     - Estimated treatment effect (OR) derived from indirect evidence
+ RoR        - Ratio of Ratios (direct versus indirect)
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

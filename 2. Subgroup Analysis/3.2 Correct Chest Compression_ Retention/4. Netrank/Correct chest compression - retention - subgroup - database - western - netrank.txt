@@ -1,0 +1,14 @@
+                        P-score (common) P-score (random)
+Feedback device                   0.9552           0.9573
+Self-learning                     0.8366           0.8443
+Spaced learning                   0.9240           0.7613
+Interactive learning              0.7170           0.6798
+Booster training                  0.6559           0.6537
+Online learning                   0.5303           0.4986
+Hybrid learning                   0.4875           0.4722
+Traditional training              0.4084           0.3652
+Virtual reality                   0.2714           0.2987
+No intervention                   0.2324           0.2888
+Other training formats            0.2275           0.2640
+Flipped classroom                 0.1554           0.2180
+Instructor-led teaching           0.0984           0.1979

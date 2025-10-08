@@ -1,0 +1,3 @@
+                     P-score (common) P-score (random)
+Self-learning                  0.9863           0.9863
+Traditional training           0.0137           0.0137

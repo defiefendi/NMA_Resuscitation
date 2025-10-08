@@ -1,0 +1,130 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                            comparison k prop   nma direct indir.  Diff     z  p-value
+       Computer-based simulation : Deliberate practice 0    0 -0.20      .  -0.20     .     .        .
+           Computer-based simulation : Feedback device 0    0 -0.03      .  -0.03     .     .        .
+    Computer-based simulation : High-fidelity manikins 0    0 -1.76      .  -1.76     .     .        .
+           Computer-based simulation : Hybrid learning 0    0 -0.19      .  -0.19     .     .        .
+           Computer-based simulation : No intervention 1 0.98  0.15   0.27  -7.41  7.67  4.31 < 0.0001
+    Computer-based simulation : Peer-assisted learning 0    0 -1.86      .  -1.86     .     .        .
+ Computer-based simulation : Simulation-based training 0    0 -1.53      .  -1.53     .     .        .
+      Computer-based simulation : Traditional training 1 0.91 -0.25   0.01  -2.74  2.75  4.31 < 0.0001
+                     Computer-based simulation : Video 1 0.67  1.50   0.59   3.34 -2.75 -4.31 < 0.0001
+           Computer-based simulation : Virtual reality 0    0  1.16      .   1.16     .     .        .
+                 Deliberate practice : Feedback device 0    0  0.17      .   0.17     .     .        .
+          Deliberate practice : High-fidelity manikins 0    0 -1.56      .  -1.56     .     .        .
+                 Deliberate practice : Hybrid learning 0    0  0.01      .   0.01     .     .        .
+                 Deliberate practice : No intervention 0    0  0.35      .   0.35     .     .        .
+          Deliberate practice : Peer-assisted learning 0    0 -1.66      .  -1.66     .     .        .
+       Deliberate practice : Simulation-based training 0    0 -1.33      .  -1.33     .     .        .
+            Deliberate practice : Traditional training 1 1.00 -0.05  -0.05      .     .     .        .
+                           Deliberate practice : Video 0    0  1.70      .   1.70     .     .        .
+                 Deliberate practice : Virtual reality 0    0  1.36      .   1.36     .     .        .
+              Feedback device : High-fidelity manikins 0    0 -1.73      .  -1.73     .     .        .
+                     Feedback device : Hybrid learning 0    0 -0.16      .  -0.16     .     .        .
+                     Feedback device : No intervention 0    0  0.18      .   0.18     .     .        .
+              Feedback device : Peer-assisted learning 0    0 -1.82      .  -1.82     .     .        .
+           Feedback device : Simulation-based training 0    0 -1.49      .  -1.49     .     .        .
+                Feedback device : Traditional training 1 1.00 -0.21  -0.21      .     .     .        .
+                               Feedback device : Video 0    0  1.54      .   1.54     .     .        .
+                     Feedback device : Virtual reality 0    0  1.19      .   1.19     .     .        .
+              High-fidelity manikins : Hybrid learning 0    0  1.57      .   1.57     .     .        .
+              High-fidelity manikins : No intervention 0    0  1.91      .   1.91     .     .        .
+       High-fidelity manikins : Peer-assisted learning 0    0 -0.09      .  -0.09     .     .        .
+    High-fidelity manikins : Simulation-based training 1 0.83  0.24   0.55  -1.25  1.80  4.29 < 0.0001
+         High-fidelity manikins : Traditional training 1 0.79  1.51   1.16   2.88 -1.72 -4.29 < 0.0001
+                        High-fidelity manikins : Video 0    0  3.26      .   3.26     .     .        .
+              High-fidelity manikins : Virtual reality 0    0  2.92      .   2.92     .     .        .
+                     Hybrid learning : No intervention 0    0  0.34      .   0.34     .     .        .
+              Hybrid learning : Peer-assisted learning 0    0 -1.66      .  -1.66     .     .        .
+           Hybrid learning : Simulation-based training 0    0 -1.33      .  -1.33     .     .        .
+                Hybrid learning : Traditional training 2 1.00 -0.06  -0.06      .     .     .        .
+                               Hybrid learning : Video 0    0  1.70      .   1.70     .     .        .
+                     Hybrid learning : Virtual reality 0    0  1.35      .   1.35     .     .        .
+              No intervention : Peer-assisted learning 0    0 -2.00      .  -2.00     .     .        .
+           No intervention : Simulation-based training 0    0 -1.67      .  -1.67     .     .        .
+                No intervention : Traditional training 1 0.98 -0.40  -0.26  -7.33  7.07  4.31 < 0.0001
+                               No intervention : Video 0    0  1.35      .   1.35     .     .        .
+                     No intervention : Virtual reality 0    0  1.01      .   1.01     .     .        .
+    Peer-assisted learning : Simulation-based training 0    0  0.33      .   0.33     .     .        .
+         Peer-assisted learning : Traditional training 1 0.81  1.61   1.09   3.83 -2.75 -4.31 < 0.0001
+                        Peer-assisted learning : Video 1 0.61  3.36   4.42   1.67  2.75  4.31 < 0.0001
+              Peer-assisted learning : Virtual reality 0    0  3.01      .   3.01     .     .        .
+      Simulation-based training : Traditional training 4 1.00  1.28   1.28      .     .     .        .
+                     Simulation-based training : Video 0    0  3.03      .   3.03     .     .        .
+           Simulation-based training : Virtual reality 0    0  2.69      .   2.69     .     .        .
+                          Video : Traditional training 0    0 -1.75      .  -1.75     .     .        .
+                Virtual reality : Traditional training 0    0 -1.41      .  -1.41     .     .        .
+                               Video : Virtual reality 1 1.00 -0.34  -0.34      .     .     .        .
+
+Random effects model: 
+
+                                            comparison k prop   nma direct indir.  Diff     z p-value
+       Computer-based simulation : Deliberate practice 0    0 -0.58      .  -0.58     .     .       .
+           Computer-based simulation : Feedback device 0    0 -0.42      .  -0.42     .     .       .
+    Computer-based simulation : High-fidelity manikins 0    0 -2.20      .  -2.20     .     .       .
+           Computer-based simulation : Hybrid learning 0    0 -0.62      .  -0.62     .     .       .
+           Computer-based simulation : No intervention 1 0.94 -0.05   0.27  -5.31  5.58  1.42  0.1560
+    Computer-based simulation : Peer-assisted learning 0    0 -2.39      .  -2.39     .     .       .
+ Computer-based simulation : Simulation-based training 0    0 -2.06      .  -2.06     .     .       .
+      Computer-based simulation : Traditional training 1 0.77 -0.63   0.01  -2.74  2.75  1.42  0.1560
+                     Computer-based simulation : Video 1 0.74  1.30   0.59   3.34 -2.75 -1.42  0.1560
+           Computer-based simulation : Virtual reality 0    0  0.96      .   0.96     .     .       .
+                 Deliberate practice : Feedback device 0    0  0.17      .   0.17     .     .       .
+          Deliberate practice : High-fidelity manikins 0    0 -1.62      .  -1.62     .     .       .
+                 Deliberate practice : Hybrid learning 0    0 -0.04      .  -0.04     .     .       .
+                 Deliberate practice : No intervention 0    0  0.53      .   0.53     .     .       .
+          Deliberate practice : Peer-assisted learning 0    0 -1.81      .  -1.81     .     .       .
+       Deliberate practice : Simulation-based training 0    0 -1.47      .  -1.47     .     .       .
+            Deliberate practice : Traditional training 1 1.00 -0.05  -0.05      .     .     .       .
+                           Deliberate practice : Video 0    0  1.88      .   1.88     .     .       .
+                 Deliberate practice : Virtual reality 0    0  1.54      .   1.54     .     .       .
+              Feedback device : High-fidelity manikins 0    0 -1.78      .  -1.78     .     .       .
+                     Feedback device : Hybrid learning 0    0 -0.20      .  -0.20     .     .       .
+                     Feedback device : No intervention 0    0  0.37      .   0.37     .     .       .
+              Feedback device : Peer-assisted learning 0    0 -1.97      .  -1.97     .     .       .
+           Feedback device : Simulation-based training 0    0 -1.64      .  -1.64     .     .       .
+                Feedback device : Traditional training 1 1.00 -0.21  -0.21      .     .     .       .
+                               Feedback device : Video 0    0  1.72      .   1.72     .     .       .
+                     Feedback device : Virtual reality 0    0  1.38      .   1.38     .     .       .
+              High-fidelity manikins : Hybrid learning 0    0  1.58      .   1.58     .     .       .
+              High-fidelity manikins : No intervention 0    0  2.15      .   2.15     .     .       .
+       High-fidelity manikins : Peer-assisted learning 0    0 -0.19      .  -0.19     .     .       .
+    High-fidelity manikins : Simulation-based training 1 0.81  0.14   0.55  -1.64  2.19  1.01  0.3102
+         High-fidelity manikins : Traditional training 1 0.81  1.57   1.16   3.34 -2.18 -1.01  0.3102
+                        High-fidelity manikins : Video 0    0  3.50      .   3.50     .     .       .
+              High-fidelity manikins : Virtual reality 0    0  3.16      .   3.16     .     .       .
+                     Hybrid learning : No intervention 0    0  0.57      .   0.57     .     .       .
+              Hybrid learning : Peer-assisted learning 0    0 -1.77      .  -1.77     .     .       .
+           Hybrid learning : Simulation-based training 0    0 -1.43      .  -1.43     .     .       .
+                Hybrid learning : Traditional training 2 1.00 -0.01  -0.01      .     .     .       .
+                               Hybrid learning : Video 0    0  1.92      .   1.92     .     .       .
+                     Hybrid learning : Virtual reality 0    0  1.58      .   1.58     .     .       .
+              No intervention : Peer-assisted learning 0    0 -2.34      .  -2.34     .     .       .
+           No intervention : Simulation-based training 0    0 -2.01      .  -2.01     .     .       .
+                No intervention : Traditional training 1 0.94 -0.58  -0.26  -5.82  5.56  1.42  0.1560
+                               No intervention : Video 0    0  1.35      .   1.35     .     .       .
+                     No intervention : Virtual reality 0    0  1.01      .   1.01     .     .       .
+    Peer-assisted learning : Simulation-based training 0    0  0.33      .   0.33     .     .       .
+         Peer-assisted learning : Traditional training 1 0.76  1.76   1.09   3.83 -2.75 -1.42  0.1560
+                        Peer-assisted learning : Video 1 0.74  3.69   4.42   1.67  2.75  1.42  0.1560
+              Peer-assisted learning : Virtual reality 0    0  3.35      .   3.35     .     .       .
+      Simulation-based training : Traditional training 4 1.00  1.42   1.42      .     .     .       .
+                     Simulation-based training : Video 0    0  3.36      .   3.36     .     .       .
+           Simulation-based training : Virtual reality 0    0  3.01      .   3.01     .     .       .
+                          Video : Traditional training 0    0 -1.93      .  -1.93     .     .       .
+                Virtual reality : Traditional training 0    0 -1.59      .  -1.59     .     .       .
+                               Video : Virtual reality 1 1.00 -0.34  -0.34      .     .     .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

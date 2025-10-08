@@ -1,0 +1,12 @@
+                        P-score (common) P-score (random)
+Self-learning                     0.8519           0.9035
+Interactive learning              0.9228           0.8186
+Booster training                  0.7182           0.6569
+Feedback device                   0.6365           0.5793
+Other training formats            0.6081           0.5580
+Traditional training              0.4362           0.4496
+Video                             0.3650           0.4153
+No intervention                   0.3672           0.3876
+Cognitive aid                     0.1679           0.2621
+Virtual reality                   0.3967           0.2530
+Instructor-led teaching           0.0295           0.2161

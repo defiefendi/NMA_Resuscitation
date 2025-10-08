@@ -1,0 +1,92 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                            comparison k prop     nma  direct  indir.    Diff     z p-value
+           Computer-based simulation : Feedback device 0    0 -0.8801       . -0.8801       .     .       .
+         Computer-based simulation : Flipped classroom 0    0 -1.1724       . -1.1724       .     .       .
+    Computer-based simulation : High-fidelity manikins 0    0 -0.6459       . -0.6459       .     .       .
+      Computer-based simulation : Interactive learning 0    0 -0.8283       . -0.8283       .     .       .
+     Computer-based simulation : Low-fidelity manikins 0    0 -0.9610       . -0.9610       .     .       .
+ Computer-based simulation : Simulation-based training 0    0 -0.7199       . -0.7199       .     .       .
+      Computer-based simulation : Traditional training 3 1.00 -0.9020 -0.9020       .       .     .       .
+           Computer-based simulation : Virtual reality 0    0  0.5540       .  0.5540       .     .       .
+                   Feedback device : Flipped classroom 0    0 -0.2923       . -0.2923       .     .       .
+              Feedback device : High-fidelity manikins 0    0  0.2342       .  0.2342       .     .       .
+                Feedback device : Interactive learning 1 0.92  0.0518  0.0000  0.6823 -0.6823 -2.73  0.0063
+               Feedback device : Low-fidelity manikins 0    0 -0.0809       . -0.0809       .     .       .
+           Feedback device : Simulation-based training 0    0  0.1601       .  0.1601       .     .       .
+                Feedback device : Traditional training 1 0.93 -0.0219  0.0280 -0.6671  0.6951  2.73  0.0063
+                     Feedback device : Virtual reality 0    0  1.4341       .  1.4341       .     .       .
+            Flipped classroom : High-fidelity manikins 0    0  0.5265       .  0.5265       .     .       .
+              Flipped classroom : Interactive learning 0    0  0.3441       .  0.3441       .     .       .
+             Flipped classroom : Low-fidelity manikins 0    0  0.2114       .  0.2114       .     .       .
+         Flipped classroom : Simulation-based training 0    0  0.4524       .  0.4524       .     .       .
+              Flipped classroom : Traditional training 1 1.00  0.2704  0.2704       .       .     .       .
+                   Flipped classroom : Virtual reality 0    0  1.7264       .  1.7264       .     .       .
+         High-fidelity manikins : Interactive learning 0    0 -0.1825       . -0.1825       .     .       .
+        High-fidelity manikins : Low-fidelity manikins 2 1.00 -0.3151 -0.3151       .       .     .       .
+    High-fidelity manikins : Simulation-based training 0    0 -0.0741       . -0.0741       .     .       .
+         High-fidelity manikins : Traditional training 1 1.00 -0.2561 -0.2561       .       .     .       .
+              High-fidelity manikins : Virtual reality 0    0  1.1999       .  1.1999       .     .       .
+          Interactive learning : Low-fidelity manikins 0    0 -0.1327       . -0.1327       .     .       .
+      Interactive learning : Simulation-based training 0    0  0.1084       .  0.1084       .     .       .
+           Interactive learning : Traditional training 2 1.00 -0.0737 -0.0737       .       .     .       .
+                Interactive learning : Virtual reality 0    0  1.3823       .  1.3823       .     .       .
+     Low-fidelity manikins : Simulation-based training 0    0  0.2410       .  0.2410       .     .       .
+          Low-fidelity manikins : Traditional training 0    0  0.0590       .  0.0590       .     .       .
+               Low-fidelity manikins : Virtual reality 0    0  1.5150       .  1.5150       .     .       .
+      Simulation-based training : Traditional training 1 1.00 -0.1821 -0.1821       .       .     .       .
+           Simulation-based training : Virtual reality 0    0  1.2739       .  1.2739       .     .       .
+                Virtual reality : Traditional training 1 1.00 -1.4560 -1.4560       .       .     .       .
+
+Random effects model: 
+
+                                            comparison k prop     nma  direct  indir.    Diff     z p-value
+           Computer-based simulation : Feedback device 0    0 -0.8107       . -0.8107       .     .       .
+         Computer-based simulation : Flipped classroom 0    0 -1.1312       . -1.1312       .     .       .
+    Computer-based simulation : High-fidelity manikins 0    0 -0.6047       . -0.6047       .     .       .
+      Computer-based simulation : Interactive learning 0    0 -0.7324       . -0.7324       .     .       .
+     Computer-based simulation : Low-fidelity manikins 0    0 -0.9108       . -0.9108       .     .       .
+ Computer-based simulation : Simulation-based training 0    0 -0.6788       . -0.6788       .     .       .
+      Computer-based simulation : Traditional training 3 1.00 -0.8608 -0.8608       .       .     .       .
+           Computer-based simulation : Virtual reality 0    0  0.5952       .  0.5952       .     .       .
+                   Feedback device : Flipped classroom 0    0 -0.3205       . -0.3205       .     .       .
+              Feedback device : High-fidelity manikins 0    0  0.2060       .  0.2060       .     .       .
+                Feedback device : Interactive learning 1 0.88  0.0784  0.0000  0.6587 -0.6587 -0.96  0.3381
+               Feedback device : Low-fidelity manikins 0    0 -0.1001       . -0.1001       .     .       .
+           Feedback device : Simulation-based training 0    0  0.1320       .  0.1320       .     .       .
+                Feedback device : Traditional training 1 0.88 -0.0501  0.0280 -0.6316  0.6596  0.96  0.3381
+                     Feedback device : Virtual reality 0    0  1.4059       .  1.4059       .     .       .
+            Flipped classroom : High-fidelity manikins 0    0  0.5265       .  0.5265       .     .       .
+              Flipped classroom : Interactive learning 0    0  0.3988       .  0.3988       .     .       .
+             Flipped classroom : Low-fidelity manikins 0    0  0.2204       .  0.2204       .     .       .
+         Flipped classroom : Simulation-based training 0    0  0.4524       .  0.4524       .     .       .
+              Flipped classroom : Traditional training 1 1.00  0.2704  0.2704       .       .     .       .
+                   Flipped classroom : Virtual reality 0    0  1.7264       .  1.7264       .     .       .
+         High-fidelity manikins : Interactive learning 0    0 -0.1277       . -0.1277       .     .       .
+        High-fidelity manikins : Low-fidelity manikins 2 1.00 -0.3061 -0.3061       .       .     .       .
+    High-fidelity manikins : Simulation-based training 0    0 -0.0741       . -0.0741       .     .       .
+         High-fidelity manikins : Traditional training 1 1.00 -0.2561 -0.2561       .       .     .       .
+              High-fidelity manikins : Virtual reality 0    0  1.1999       .  1.1999       .     .       .
+          Interactive learning : Low-fidelity manikins 0    0 -0.1784       . -0.1784       .     .       .
+      Interactive learning : Simulation-based training 0    0  0.0536       .  0.0536       .     .       .
+           Interactive learning : Traditional training 2 1.00 -0.1285 -0.1285       .       .     .       .
+                Interactive learning : Virtual reality 0    0  1.3275       .  1.3275       .     .       .
+     Low-fidelity manikins : Simulation-based training 0    0  0.2320       .  0.2320       .     .       .
+          Low-fidelity manikins : Traditional training 0    0  0.0500       .  0.0500       .     .       .
+               Low-fidelity manikins : Virtual reality 0    0  1.5060       .  1.5060       .     .       .
+      Simulation-based training : Traditional training 1 1.00 -0.1821 -0.1821       .       .     .       .
+           Simulation-based training : Virtual reality 0    0  1.2739       .  1.2739       .     .       .
+                Virtual reality : Traditional training 1 1.00 -1.4560 -1.4560       .       .     .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)

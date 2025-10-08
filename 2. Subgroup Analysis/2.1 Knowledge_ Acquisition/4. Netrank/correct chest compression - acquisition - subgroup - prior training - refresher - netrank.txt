@@ -1,0 +1,14 @@
+                          P-score (common) P-score (random)
+Spaced learning                     0.9950           0.8540
+Feedback device                     0.3982           0.6826
+Booster training                    0.7566           0.6112
+Interactive learning                0.8310           0.5566
+Computer-based simulation           0.6575           0.5106
+Online learning                     0.4750           0.4811
+Self-learning                       0.2357           0.4402
+Simulation-based training           0.5300           0.4387
+No intervention                     0.4653           0.4105
+Video                               0.0141           0.4087
+Traditional training                0.5759           0.3853
+Instructor-led teaching             0.3239           0.3818
+Other training formats              0.2417           0.3387

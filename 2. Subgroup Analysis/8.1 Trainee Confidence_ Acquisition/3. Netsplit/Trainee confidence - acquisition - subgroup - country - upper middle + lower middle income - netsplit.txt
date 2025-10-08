@@ -1,0 +1,62 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                         comparison k prop   nma direct indir. Diff z p-value
+          Booster training : Peer-assisted learning 0    0 -0.40      .  -0.40    . .       .
+           Booster training : Precourse preparation 0    0  0.30      .   0.30    . .       .
+                   Booster training : Self-learning 0    0  0.09      .   0.09    . .       .
+       Booster training : Simulation-based training 0    0 -0.93      .  -0.93    . .       .
+            Booster training : Traditional training 1 1.00  0.31   0.31      .    . .       .
+                 Booster training : Virtual reality 0    0  0.21      .   0.21    . .       .
+     Peer-assisted learning : Precourse preparation 0    0  0.70      .   0.70    . .       .
+             Peer-assisted learning : Self-learning 0    0  0.49      .   0.49    . .       .
+ Peer-assisted learning : Simulation-based training 0    0 -0.53      .  -0.53    . .       .
+      Peer-assisted learning : Traditional training 1 1.00  0.71   0.71      .    . .       .
+           Peer-assisted learning : Virtual reality 0    0  0.61      .   0.61    . .       .
+              Precourse preparation : Self-learning 0    0 -0.20      .  -0.20    . .       .
+  Precourse preparation : Simulation-based training 0    0 -1.22      .  -1.22    . .       .
+       Precourse preparation : Traditional training 1 1.00  0.01   0.01      .    . .       .
+            Precourse preparation : Virtual reality 0    0 -0.09      .  -0.09    . .       .
+          Self-learning : Simulation-based training 0    0 -1.02      .  -1.02    . .       .
+               Self-learning : Traditional training 1 1.00  0.21   0.21      .    . .       .
+                    Self-learning : Virtual reality 0    0  0.12      .   0.12    . .       .
+   Simulation-based training : Traditional training 2 1.00  1.23   1.23      .    . .       .
+        Simulation-based training : Virtual reality 0    0  1.14      .   1.14    . .       .
+             Virtual reality : Traditional training 2 1.00  0.10   0.10      .    . .       .
+
+Random effects model: 
+
+                                         comparison k prop   nma direct indir. Diff z p-value
+          Booster training : Peer-assisted learning 0    0 -0.40      .  -0.40    . .       .
+           Booster training : Precourse preparation 0    0  0.30      .   0.30    . .       .
+                   Booster training : Self-learning 0    0  0.09      .   0.09    . .       .
+       Booster training : Simulation-based training 0    0 -1.13      .  -1.13    . .       .
+            Booster training : Traditional training 1 1.00  0.31   0.31      .    . .       .
+                 Booster training : Virtual reality 0    0  0.21      .   0.21    . .       .
+     Peer-assisted learning : Precourse preparation 0    0  0.70      .   0.70    . .       .
+             Peer-assisted learning : Self-learning 0    0  0.49      .   0.49    . .       .
+ Peer-assisted learning : Simulation-based training 0    0 -0.73      .  -0.73    . .       .
+      Peer-assisted learning : Traditional training 1 1.00  0.71   0.71      .    . .       .
+           Peer-assisted learning : Virtual reality 0    0  0.61      .   0.61    . .       .
+              Precourse preparation : Self-learning 0    0 -0.20      .  -0.20    . .       .
+  Precourse preparation : Simulation-based training 0    0 -1.43      .  -1.43    . .       .
+       Precourse preparation : Traditional training 1 1.00  0.01   0.01      .    . .       .
+            Precourse preparation : Virtual reality 0    0 -0.08      .  -0.08    . .       .
+          Self-learning : Simulation-based training 0    0 -1.23      .  -1.23    . .       .
+               Self-learning : Traditional training 1 1.00  0.21   0.21      .    . .       .
+                    Self-learning : Virtual reality 0    0  0.12      .   0.12    . .       .
+   Simulation-based training : Traditional training 2 1.00  1.44   1.44      .    . .       .
+        Simulation-based training : Virtual reality 0    0  1.35      .   1.35    . .       .
+             Virtual reality : Traditional training 2 1.00  0.09   0.09      .    . .       .
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)
