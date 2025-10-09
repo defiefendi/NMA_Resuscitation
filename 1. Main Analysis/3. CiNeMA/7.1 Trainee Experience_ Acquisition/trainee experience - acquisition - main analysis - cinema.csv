@@ -1,277 +1,277 @@
-﻿Comparison;Number of studies;Within-study bias;Reporting bias;Indirectness;Imprecision;Heterogeneity;Incoherence;Confidence rating
-Cognitive aid:Feedback device;1;Some concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Traditional training;1;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Simulation based training;2;Some concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Traditional training;1;Some concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Deliberate practice;1;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Debriefing:Traditional training;1;Major concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Very low
-Deliberate practice:Traditional training;1;No concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Low
-Feedback device:Traditional training;2;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Traditional training;5;Major concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Very low
-High fidelity manikins:Lecture only;1;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-High fidelity manikins:Life model;1;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-High fidelity manikins:Low fidelity manikins;5;No concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Low
-High fidelity manikins:No intervention;1;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-High fidelity manikins:Traditional training;5;Major concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Very low
-High fidelity manikins:Virtual reality;2;No concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Low
-Hybrid learning:On-line learning;1;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Hybrid learning:Traditional training;2;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Instructure-led teaching:Self learning;2;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Interactive learning:Self learning;1;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Interactive learning:Traditional training;9;Major concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Very low
-Lecture only:Life model;1;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-On-line learning:Traditional training;6;No concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Low
-Other training format:Traditional training;3;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Peer assisted learning:Precourse preparation;1;Some concerns;Low risk;No concerns;Some concerns;Some concerns;Major concerns;Very low
-Peer assisted learning:Traditional training;3;Major concerns;Low risk;No concerns;Major concerns;No concerns;Major concerns;Very low
-Precourse preparation:Traditional training;2;Some concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Very low
-Self learning:Traditional training;3;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Simulation based training:Traditional training;10;Major concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Very low
-Simulation based training:Virtual reality;1;No concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Low
-Teamwork training:Traditional training;1;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Traditional training:Video;2;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Traditional training:Virtual reality;3;No concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Low
-Video:Virtual reality;2;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Cognitive aid:Computer based simulation;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Debriefing;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Deliberate practice;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Cognitive aid:Flipped classroom;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:High fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Hybrid learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Instructure-led teaching;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Cognitive aid:Interactive learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Lecture only;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Life model;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Low fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Cognitive aid:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Other training format;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Precourse preparation;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Cognitive aid:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Video;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Cognitive aid:Virtual reality;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Debriefing;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Deliberate practice;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Computer based simulation:Feedback device;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Flipped classroom;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:High fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Hybrid learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Instructure-led teaching;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Computer based simulation:Interactive learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Lecture only;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Life model;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Low fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Computer based simulation:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Other training format;0;Some concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Peer assisted learning;0;Some concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Precourse preparation;0;Some concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Computer based simulation:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Video;0;Some concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Computer based simulation:Virtual reality;0;Some concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Feedback device;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Flipped classroom;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:High fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Hybrid learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Instructure-led teaching;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;High
-Debriefing:Interactive learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Lecture only;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Life model;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Low fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Debriefing:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Other training format;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Precourse preparation;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Debriefing:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Video;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Debriefing:Virtual reality;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Deliberate practice:Feedback device;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Deliberate practice:Flipped classroom;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:High fidelity manikins;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:Hybrid learning;0;No concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Low
-Deliberate practice:Instructure-led teaching;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:Interactive learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:Lecture only;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Deliberate practice:Life model;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Deliberate practice:Low fidelity manikins;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:On-line learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:Other training format;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:Peer assisted learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:Precourse preparation;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:Self learning;0;No concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Low
-Deliberate practice:Simulation based training;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Deliberate practice:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Deliberate practice:Video;0;No concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Low
-Deliberate practice:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Feedback device:Flipped classroom;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:High fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Hybrid learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Instructure-led teaching;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Feedback device:Interactive learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Lecture only;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Life model;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Low fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Feedback device:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Other training format;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Precourse preparation;0;Major concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Very low
-Feedback device:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Feedback device:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Feedback device:Video;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Feedback device:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Flipped classroom:High fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Hybrid learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Instructure-led teaching;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Flipped classroom:Interactive learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Lecture only;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Life model;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Low fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Flipped classroom:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Other training format;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Precourse preparation;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Flipped classroom:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Video;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Flipped classroom:Virtual reality;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-High fidelity manikins:Hybrid learning;0;Major concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Very low
-High fidelity manikins:Instructure-led teaching;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-High fidelity manikins:Interactive learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-High fidelity manikins:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-High fidelity manikins:Other training format;0;Major concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Very low
-High fidelity manikins:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-High fidelity manikins:Precourse preparation;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-High fidelity manikins:Self learning;0;No concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Low
-High fidelity manikins:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-High fidelity manikins:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-High fidelity manikins:Video;0;No concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Low
-Hybrid learning:Instructure-led teaching;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Hybrid learning:Interactive learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Hybrid learning:Lecture only;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Hybrid learning:Life model;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Hybrid learning:Low fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Hybrid learning:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Hybrid learning:Other training format;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Hybrid learning:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Hybrid learning:Precourse preparation;0;Major concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Very low
-Hybrid learning:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Hybrid learning:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Hybrid learning:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Hybrid learning:Video;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Hybrid learning:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Interactive learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Lecture only;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Life model;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Low fidelity manikins;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:On-line learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Other training format;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Peer assisted learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Precourse preparation;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Simulation based training;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Teamwork training;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Traditional training;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Video;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Instructure-led teaching:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Interactive learning:Lecture only;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:Life model;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:Low fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Interactive learning:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:Other training format;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:Precourse preparation;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:Video;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Interactive learning:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Lecture only:Low fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:No intervention;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:Other training format;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:Precourse preparation;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:Self learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:Traditional training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:Video;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Lecture only:Virtual reality;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Low fidelity manikins;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:No intervention;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Other training format;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Precourse preparation;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Self learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Traditional training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Video;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Life model:Virtual reality;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Low fidelity manikins:No intervention;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Low fidelity manikins:On-line learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Low fidelity manikins:Other training format;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Low fidelity manikins:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Low fidelity manikins:Precourse preparation;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Low fidelity manikins:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Low fidelity manikins:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Low fidelity manikins:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Low fidelity manikins:Traditional training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Low fidelity manikins:Video;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Low fidelity manikins:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-No intervention:On-line learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-No intervention:Other training format;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-No intervention:Peer assisted learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-No intervention:Precourse preparation;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-No intervention:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-No intervention:Simulation based training;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-No intervention:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-No intervention:Traditional training;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-No intervention:Video;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-No intervention:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-On-line learning:Other training format;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-On-line learning:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-On-line learning:Precourse preparation;0;Some concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-On-line learning:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-On-line learning:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-On-line learning:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-On-line learning:Video;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-On-line learning:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Other training format:Peer assisted learning;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Other training format:Precourse preparation;0;Some concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Very low
-Other training format:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Other training format:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Other training format:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Other training format:Video;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Other training format:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Peer assisted learning:Self learning;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Peer assisted learning:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Peer assisted learning:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Peer assisted learning:Video;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Peer assisted learning:Virtual reality;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Precourse preparation:Self learning;0;No concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Low
-Precourse preparation:Simulation based training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Precourse preparation:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Precourse preparation:Video;0;Major concerns;Low risk;No concerns;No concerns;Major concerns;No concerns;Very low
-Precourse preparation:Virtual reality;0;Major concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Very low
-Self learning:Simulation based training;0;No concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Low
-Self learning:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Self learning:Video;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Self learning:Virtual reality;0;No concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Low
-Simulation based training:Teamwork training;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Simulation based training:Video;0;Major concerns;Low risk;No concerns;Some concerns;Some concerns;No concerns;Very low
-Teamwork training:Video;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
-Teamwork training:Virtual reality;0;Major concerns;Low risk;No concerns;Major concerns;No concerns;No concerns;Very low
+﻿Comparison,Number of studies,Within-study bias,Reporting bias,Indirectness,Imprecision,Heterogeneity,Incoherence,Confidence rating
+Cognitive aid:Feedback device,1,Some concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Traditional training,1,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Simulation based training,2,Some concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Traditional training,1,Some concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Deliberate practice,1,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Debriefing:Traditional training,1,Major concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Very low
+Deliberate practice:Traditional training,1,No concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Low
+Feedback device:Traditional training,2,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Traditional training,5,Major concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Very low
+High fidelity manikins:Lecture only,1,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+High fidelity manikins:Life model,1,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+High fidelity manikins:Low fidelity manikins,5,No concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Low
+High fidelity manikins:No intervention,1,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+High fidelity manikins:Traditional training,5,Major concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Very low
+High fidelity manikins:Virtual reality,2,No concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Low
+Hybrid learning:On-line learning,1,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Hybrid learning:Traditional training,2,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Instructure-led teaching:Self learning,2,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Interactive learning:Self learning,1,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Interactive learning:Traditional training,9,Major concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Very low
+Lecture only:Life model,1,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+On-line learning:Traditional training,6,No concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Low
+Other training format:Traditional training,3,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Peer assisted learning:Precourse preparation,1,Some concerns,Low risk,No concerns,Some concerns,Some concerns,Major concerns,Very low
+Peer assisted learning:Traditional training,3,Major concerns,Low risk,No concerns,Major concerns,No concerns,Major concerns,Very low
+Precourse preparation:Traditional training,2,Some concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Very low
+Self learning:Traditional training,3,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Simulation based training:Traditional training,10,Major concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Very low
+Simulation based training:Virtual reality,1,No concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Low
+Teamwork training:Traditional training,1,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Traditional training:Video,2,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Traditional training:Virtual reality,3,No concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Low
+Video:Virtual reality,2,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Cognitive aid:Computer based simulation,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Debriefing,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Deliberate practice,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Cognitive aid:Flipped classroom,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:High fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Hybrid learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Instructure-led teaching,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Cognitive aid:Interactive learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Lecture only,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Life model,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Low fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Cognitive aid:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Other training format,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Precourse preparation,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Cognitive aid:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Video,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Cognitive aid:Virtual reality,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Debriefing,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Deliberate practice,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Computer based simulation:Feedback device,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Flipped classroom,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:High fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Hybrid learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Instructure-led teaching,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Computer based simulation:Interactive learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Lecture only,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Life model,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Low fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Computer based simulation:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Other training format,0,Some concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Peer assisted learning,0,Some concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Precourse preparation,0,Some concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Computer based simulation:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Video,0,Some concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Computer based simulation:Virtual reality,0,Some concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Feedback device,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Flipped classroom,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:High fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Hybrid learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Instructure-led teaching,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,High
+Debriefing:Interactive learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Lecture only,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Life model,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Low fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Debriefing:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Other training format,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Precourse preparation,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Debriefing:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Video,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Debriefing:Virtual reality,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Deliberate practice:Feedback device,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Deliberate practice:Flipped classroom,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:High fidelity manikins,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:Hybrid learning,0,No concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Low
+Deliberate practice:Instructure-led teaching,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:Interactive learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:Lecture only,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Deliberate practice:Life model,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Deliberate practice:Low fidelity manikins,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:On-line learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:Other training format,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:Peer assisted learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:Precourse preparation,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:Self learning,0,No concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Low
+Deliberate practice:Simulation based training,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Deliberate practice:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Deliberate practice:Video,0,No concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Low
+Deliberate practice:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Feedback device:Flipped classroom,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:High fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Hybrid learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Instructure-led teaching,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Feedback device:Interactive learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Lecture only,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Life model,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Low fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Feedback device:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Other training format,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Precourse preparation,0,Major concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Very low
+Feedback device:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Feedback device:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Feedback device:Video,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Feedback device:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Flipped classroom:High fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Hybrid learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Instructure-led teaching,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Flipped classroom:Interactive learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Lecture only,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Life model,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Low fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Flipped classroom:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Other training format,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Precourse preparation,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Flipped classroom:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Video,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Flipped classroom:Virtual reality,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+High fidelity manikins:Hybrid learning,0,Major concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Very low
+High fidelity manikins:Instructure-led teaching,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+High fidelity manikins:Interactive learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+High fidelity manikins:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+High fidelity manikins:Other training format,0,Major concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Very low
+High fidelity manikins:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+High fidelity manikins:Precourse preparation,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+High fidelity manikins:Self learning,0,No concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Low
+High fidelity manikins:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+High fidelity manikins:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+High fidelity manikins:Video,0,No concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Low
+Hybrid learning:Instructure-led teaching,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Hybrid learning:Interactive learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Hybrid learning:Lecture only,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Hybrid learning:Life model,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Hybrid learning:Low fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Hybrid learning:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Hybrid learning:Other training format,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Hybrid learning:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Hybrid learning:Precourse preparation,0,Major concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Very low
+Hybrid learning:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Hybrid learning:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Hybrid learning:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Hybrid learning:Video,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Hybrid learning:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Interactive learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Lecture only,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Life model,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Low fidelity manikins,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:On-line learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Other training format,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Peer assisted learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Precourse preparation,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Simulation based training,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Teamwork training,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Traditional training,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Video,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Instructure-led teaching:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Interactive learning:Lecture only,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:Life model,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:Low fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Interactive learning:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:Other training format,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:Precourse preparation,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:Video,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Interactive learning:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Lecture only:Low fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:No intervention,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:Other training format,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:Precourse preparation,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:Self learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:Traditional training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:Video,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Lecture only:Virtual reality,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Low fidelity manikins,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:No intervention,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Other training format,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Precourse preparation,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Self learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Traditional training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Video,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Life model:Virtual reality,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Low fidelity manikins:No intervention,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Low fidelity manikins:On-line learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Low fidelity manikins:Other training format,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Low fidelity manikins:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Low fidelity manikins:Precourse preparation,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Low fidelity manikins:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Low fidelity manikins:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Low fidelity manikins:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Low fidelity manikins:Traditional training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Low fidelity manikins:Video,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Low fidelity manikins:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+No intervention:On-line learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+No intervention:Other training format,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+No intervention:Peer assisted learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+No intervention:Precourse preparation,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+No intervention:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+No intervention:Simulation based training,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+No intervention:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+No intervention:Traditional training,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+No intervention:Video,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+No intervention:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+On-line learning:Other training format,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+On-line learning:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+On-line learning:Precourse preparation,0,Some concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+On-line learning:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+On-line learning:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+On-line learning:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+On-line learning:Video,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+On-line learning:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Other training format:Peer assisted learning,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Other training format:Precourse preparation,0,Some concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Very low
+Other training format:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Other training format:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Other training format:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Other training format:Video,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Other training format:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Peer assisted learning:Self learning,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Peer assisted learning:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Peer assisted learning:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Peer assisted learning:Video,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Peer assisted learning:Virtual reality,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Precourse preparation:Self learning,0,No concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Low
+Precourse preparation:Simulation based training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Precourse preparation:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Precourse preparation:Video,0,Major concerns,Low risk,No concerns,No concerns,Major concerns,No concerns,Very low
+Precourse preparation:Virtual reality,0,Major concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Very low
+Self learning:Simulation based training,0,No concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Low
+Self learning:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Self learning:Video,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Self learning:Virtual reality,0,No concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Low
+Simulation based training:Teamwork training,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Simulation based training:Video,0,Major concerns,Low risk,No concerns,Some concerns,Some concerns,No concerns,Very low
+Teamwork training:Video,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
+Teamwork training:Virtual reality,0,Major concerns,Low risk,No concerns,Major concerns,No concerns,No concerns,Very low
