@@ -1,0 +1,176 @@
+Separate indirect from direct evidence (SIDE) using back-calculation method
+
+Common effects model: 
+
+                                            comparison k prop   nma direct indir.  Diff     z  p-value
+          Booster training : Computer-based simulation 0    0 -0.49      .  -0.49     .     .        .
+                Booster training : Deliberate practice 0    0  1.88      .   1.88     .     .        .
+             Booster training : High-fidelity manikins 0    0 -0.89      .  -0.89     .     .        .
+                    Booster training : Hybrid learning 0    0  0.70      .   0.70     .     .        .
+               Booster training : Interactive learning 0    0 -0.15      .  -0.15     .     .        .
+              Booster training : Low-fidelity manikins 0    0 -0.44      .  -0.44     .     .        .
+                    Booster training : Online learning 0    0 -0.02      .  -0.02     .     .        .
+                      Booster training : Self-learning 0    0 -0.17      .  -0.17     .     .        .
+          Booster training : Simulation-based training 0    0 -0.62      .  -0.62     .     .        .
+               Booster training : Traditional training 6 1.00  0.36   0.36      .     .     .        .
+                              Booster training : Video 0    0  0.04      .   0.04     .     .        .
+                    Booster training : Virtual reality 0    0 -0.01      .  -0.01     .     .        .
+       Computer-based simulation : Deliberate practice 0    0  2.37      .   2.37     .     .        .
+    Computer-based simulation : High-fidelity manikins 0    0 -0.40      .  -0.40     .     .        .
+           Computer-based simulation : Hybrid learning 0    0  1.19      .   1.19     .     .        .
+      Computer-based simulation : Interactive learning 0    0  0.34      .   0.34     .     .        .
+     Computer-based simulation : Low-fidelity manikins 0    0  0.05      .   0.05     .     .        .
+           Computer-based simulation : Online learning 0    0  0.47      .   0.47     .     .        .
+             Computer-based simulation : Self-learning 1 0.72  0.32   0.26   0.47 -0.21 -0.37   0.7125
+ Computer-based simulation : Simulation-based training 0    0 -0.13      .  -0.13     .     .        .
+      Computer-based simulation : Traditional training 0    0  0.85      .   0.85     .     .        .
+                     Computer-based simulation : Video 1 0.59  0.53   0.62   0.41  0.21  0.37   0.7125
+           Computer-based simulation : Virtual reality 0    0  0.48      .   0.48     .     .        .
+          Deliberate practice : High-fidelity manikins 0    0 -2.77      .  -2.77     .     .        .
+                 Deliberate practice : Hybrid learning 0    0 -1.18      .  -1.18     .     .        .
+            Deliberate practice : Interactive learning 0    0 -2.03      .  -2.03     .     .        .
+           Deliberate practice : Low-fidelity manikins 0    0 -2.32      .  -2.32     .     .        .
+                 Deliberate practice : Online learning 0    0 -1.90      .  -1.90     .     .        .
+                   Deliberate practice : Self-learning 0    0 -2.05      .  -2.05     .     .        .
+       Deliberate practice : Simulation-based training 0    0 -2.50      .  -2.50     .     .        .
+            Deliberate practice : Traditional training 1 1.00 -1.52  -1.52      .     .     .        .
+                           Deliberate practice : Video 0    0 -1.84      .  -1.84     .     .        .
+                 Deliberate practice : Virtual reality 0    0 -1.89      .  -1.89     .     .        .
+              High-fidelity manikins : Hybrid learning 0    0  1.59      .   1.59     .     .        .
+         High-fidelity manikins : Interactive learning 0    0  0.74      .   0.74     .     .        .
+        High-fidelity manikins : Low-fidelity manikins 3 1.00  0.45   0.45      .     .     .        .
+              High-fidelity manikins : Online learning 0    0  0.87      .   0.87     .     .        .
+                High-fidelity manikins : Self-learning 0    0  0.72      .   0.72     .     .        .
+    High-fidelity manikins : Simulation-based training 0    0  0.27      .   0.27     .     .        .
+         High-fidelity manikins : Traditional training 2 1.00  1.25   1.25      .     .     .        .
+                        High-fidelity manikins : Video 0    0  0.93      .   0.93     .     .        .
+              High-fidelity manikins : Virtual reality 0    0  0.88      .   0.88     .     .        .
+                Hybrid learning : Interactive learning 0    0 -0.85      .  -0.85     .     .        .
+               Hybrid learning : Low-fidelity manikins 0    0 -1.14      .  -1.14     .     .        .
+                     Hybrid learning : Online learning 0    0 -0.72      .  -0.72     .     .        .
+                       Hybrid learning : Self-learning 0    0 -0.88      .  -0.88     .     .        .
+           Hybrid learning : Simulation-based training 0    0 -1.32      .  -1.32     .     .        .
+                Hybrid learning : Traditional training 1 1.00 -0.34  -0.34      .     .     .        .
+                               Hybrid learning : Video 0    0 -0.66      .  -0.66     .     .        .
+                     Hybrid learning : Virtual reality 0    0 -0.71      .  -0.71     .     .        .
+          Interactive learning : Low-fidelity manikins 0    0 -0.29      .  -0.29     .     .        .
+                Interactive learning : Online learning 0    0  0.13      .   0.13     .     .        .
+                  Interactive learning : Self-learning 0    0 -0.02      .  -0.02     .     .        .
+      Interactive learning : Simulation-based training 0    0 -0.47      .  -0.47     .     .        .
+           Interactive learning : Traditional training 1 1.00  0.51   0.51      .     .     .        .
+                          Interactive learning : Video 0    0  0.19      .   0.19     .     .        .
+                Interactive learning : Virtual reality 0    0  0.14      .   0.14     .     .        .
+               Low-fidelity manikins : Online learning 0    0  0.42      .   0.42     .     .        .
+                 Low-fidelity manikins : Self-learning 0    0  0.27      .   0.27     .     .        .
+     Low-fidelity manikins : Simulation-based training 0    0 -0.18      .  -0.18     .     .        .
+          Low-fidelity manikins : Traditional training 0    0  0.80      .   0.80     .     .        .
+                         Low-fidelity manikins : Video 0    0  0.48      .   0.48     .     .        .
+               Low-fidelity manikins : Virtual reality 0    0  0.43      .   0.43     .     .        .
+                       Online learning : Self-learning 0    0 -0.15      .  -0.15     .     .        .
+           Online learning : Simulation-based training 0    0 -0.60      .  -0.60     .     .        .
+                Online learning : Traditional training 2 1.00  0.38   0.38      .     .     .        .
+                               Online learning : Video 0    0  0.06      .   0.06     .     .        .
+                     Online learning : Virtual reality 0    0  0.01      .   0.01     .     .        .
+             Self-learning : Simulation-based training 0    0 -0.45      .  -0.45     .     .        .
+                  Self-learning : Traditional training 1 0.72  0.53   0.48   0.68 -0.21 -0.37   0.7125
+                                 Self-learning : Video 0    0  0.21      .   0.21     .     .        .
+                       Self-learning : Virtual reality 0    0  0.16      .   0.16     .     .        .
+      Simulation-based training : Traditional training 5 0.80  0.98   1.21   0.05  1.16  3.65   0.0003
+                     Simulation-based training : Video 1 0.34  0.66  -0.10   1.06 -1.16 -3.65   0.0003
+           Simulation-based training : Virtual reality 0    0  0.61      .   0.61     .     .        .
+                          Video : Traditional training 2 0.79  0.32   0.05   1.33 -1.27 -4.67 < 0.0001
+                Virtual reality : Traditional training 2 0.90  0.37   0.30   1.02 -0.72 -1.66   0.0971
+                               Video : Virtual reality 1 0.81 -0.05   0.00  -0.27  0.27  0.79   0.4312
+
+Random effects model: 
+
+                                            comparison k prop   nma direct indir.  Diff     z p-value
+          Booster training : Computer-based simulation 0    0 -0.72      .  -0.72     .     .       .
+                Booster training : Deliberate practice 0    0  1.84      .   1.84     .     .       .
+             Booster training : High-fidelity manikins 0    0 -0.93      .  -0.93     .     .       .
+                    Booster training : Hybrid learning 0    0  0.66      .   0.66     .     .       .
+               Booster training : Interactive learning 0    0 -0.19      .  -0.19     .     .       .
+              Booster training : Low-fidelity manikins 0    0 -0.44      .  -0.44     .     .       .
+                    Booster training : Online learning 0    0 -0.06      .  -0.06     .     .       .
+                      Booster training : Self-learning 0    0 -0.31      .  -0.31     .     .       .
+          Booster training : Simulation-based training 0    0 -1.06      .  -1.06     .     .       .
+               Booster training : Traditional training 6 1.00  0.31   0.31      .     .     .       .
+                              Booster training : Video 0    0 -0.27      .  -0.27     .     .       .
+                    Booster training : Virtual reality 0    0 -0.45      .  -0.45     .     .       .
+       Computer-based simulation : Deliberate practice 0    0  2.56      .   2.56     .     .       .
+    Computer-based simulation : High-fidelity manikins 0    0 -0.21      .  -0.21     .     .       .
+           Computer-based simulation : Hybrid learning 0    0  1.38      .   1.38     .     .       .
+      Computer-based simulation : Interactive learning 0    0  0.53      .   0.53     .     .       .
+     Computer-based simulation : Low-fidelity manikins 0    0  0.29      .   0.29     .     .       .
+           Computer-based simulation : Online learning 0    0  0.66      .   0.66     .     .       .
+             Computer-based simulation : Self-learning 1 0.71  0.41   0.26   0.77 -0.51 -0.43  0.6645
+ Computer-based simulation : Simulation-based training 0    0 -0.34      .  -0.34     .     .       .
+      Computer-based simulation : Traditional training 0    0  1.04      .   1.04     .     .       .
+                     Computer-based simulation : Video 1 0.68  0.45   0.62   0.10  0.51  0.43  0.6645
+           Computer-based simulation : Virtual reality 0    0  0.27      .   0.27     .     .       .
+          Deliberate practice : High-fidelity manikins 0    0 -2.76      .  -2.76     .     .       .
+                 Deliberate practice : Hybrid learning 0    0 -1.18      .  -1.18     .     .       .
+            Deliberate practice : Interactive learning 0    0 -2.03      .  -2.03     .     .       .
+           Deliberate practice : Low-fidelity manikins 0    0 -2.27      .  -2.27     .     .       .
+                 Deliberate practice : Online learning 0    0 -1.90      .  -1.90     .     .       .
+                   Deliberate practice : Self-learning 0    0 -2.15      .  -2.15     .     .       .
+       Deliberate practice : Simulation-based training 0    0 -2.90      .  -2.90     .     .       .
+            Deliberate practice : Traditional training 1 1.00 -1.52  -1.52      .     .     .       .
+                           Deliberate practice : Video 0    0 -2.11      .  -2.11     .     .       .
+                 Deliberate practice : Virtual reality 0    0 -2.29      .  -2.29     .     .       .
+              High-fidelity manikins : Hybrid learning 0    0  1.59      .   1.59     .     .       .
+         High-fidelity manikins : Interactive learning 0    0  0.74      .   0.74     .     .       .
+        High-fidelity manikins : Low-fidelity manikins 3 1.00  0.49   0.49      .     .     .       .
+              High-fidelity manikins : Online learning 0    0  0.87      .   0.87     .     .       .
+                High-fidelity manikins : Self-learning 0    0  0.62      .   0.62     .     .       .
+    High-fidelity manikins : Simulation-based training 0    0 -0.13      .  -0.13     .     .       .
+         High-fidelity manikins : Traditional training 2 1.00  1.24   1.24      .     .     .       .
+                        High-fidelity manikins : Video 0    0  0.66      .   0.66     .     .       .
+              High-fidelity manikins : Virtual reality 0    0  0.48      .   0.48     .     .       .
+                Hybrid learning : Interactive learning 0    0 -0.85      .  -0.85     .     .       .
+               Hybrid learning : Low-fidelity manikins 0    0 -1.09      .  -1.09     .     .       .
+                     Hybrid learning : Online learning 0    0 -0.72      .  -0.72     .     .       .
+                       Hybrid learning : Self-learning 0    0 -0.97      .  -0.97     .     .       .
+           Hybrid learning : Simulation-based training 0    0 -1.72      .  -1.72     .     .       .
+                Hybrid learning : Traditional training 1 1.00 -0.34  -0.34      .     .     .       .
+                               Hybrid learning : Video 0    0 -0.93      .  -0.93     .     .       .
+                     Hybrid learning : Virtual reality 0    0 -1.11      .  -1.11     .     .       .
+          Interactive learning : Low-fidelity manikins 0    0 -0.24      .  -0.24     .     .       .
+                Interactive learning : Online learning 0    0  0.13      .   0.13     .     .       .
+                  Interactive learning : Self-learning 0    0 -0.12      .  -0.12     .     .       .
+      Interactive learning : Simulation-based training 0    0 -0.87      .  -0.87     .     .       .
+           Interactive learning : Traditional training 1 1.00  0.51   0.51      .     .     .       .
+                          Interactive learning : Video 0    0 -0.08      .  -0.08     .     .       .
+                Interactive learning : Virtual reality 0    0 -0.26      .  -0.26     .     .       .
+               Low-fidelity manikins : Online learning 0    0  0.38      .   0.38     .     .       .
+                 Low-fidelity manikins : Self-learning 0    0  0.13      .   0.13     .     .       .
+     Low-fidelity manikins : Simulation-based training 0    0 -0.62      .  -0.62     .     .       .
+          Low-fidelity manikins : Traditional training 0    0  0.75      .   0.75     .     .       .
+                         Low-fidelity manikins : Video 0    0  0.17      .   0.17     .     .       .
+               Low-fidelity manikins : Virtual reality 0    0 -0.02      .  -0.02     .     .       .
+                       Online learning : Self-learning 0    0 -0.25      .  -0.25     .     .       .
+           Online learning : Simulation-based training 0    0 -1.00      .  -1.00     .     .       .
+                Online learning : Traditional training 2 1.00  0.38   0.38      .     .     .       .
+                               Online learning : Video 0    0 -0.21      .  -0.21     .     .       .
+                     Online learning : Virtual reality 0    0 -0.39      .  -0.39     .     .       .
+             Self-learning : Simulation-based training 0    0 -0.75      .  -0.75     .     .       .
+                  Self-learning : Traditional training 1 0.71  0.63   0.48   0.99 -0.51 -0.43  0.6645
+                                 Self-learning : Video 0    0  0.04      .   0.04     .     .       .
+                       Self-learning : Virtual reality 0    0 -0.14      .  -0.14     .     .       .
+      Simulation-based training : Traditional training 5 0.86  1.38   1.58   0.14  1.44  1.81  0.0696
+                     Simulation-based training : Video 1 0.38  0.79  -0.10   1.34 -1.44 -1.81  0.0696
+           Simulation-based training : Virtual reality 0    0  0.61      .   0.61     .     .       .
+                          Video : Traditional training 2 0.63  0.59   0.08   1.47 -1.39 -1.98  0.0473
+                Virtual reality : Traditional training 2 0.90  0.77   0.70   1.45 -0.75 -0.54  0.5897
+                               Video : Virtual reality 1 0.62 -0.18   0.00  -0.48  0.48  0.50  0.6154
+
+Legend:
+ comparison - Treatment comparison
+ k          - Number of studies providing direct evidence
+ prop       - Direct evidence proportion
+ nma        - Estimated treatment effect (SMD) in network meta-analysis
+ direct     - Estimated treatment effect (SMD) derived from direct evidence
+ indir.     - Estimated treatment effect (SMD) derived from indirect evidence
+ Diff       - Difference between direct and indirect treatment estimates
+ z          - z-value of test for disagreement (direct versus indirect)
+ p-value    - p-value of test for disagreement (direct versus indirect)
